@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "families": [
     {
       "id": "vr",
@@ -9218,7 +9218,7 @@
       "url": "https://hhai-conference.org/2027/",
       "event_source": "https://hhai-conference.org/2027/",
       "event_status": "verified",
-      "checked": "2026-11-20",
+      "checked": "2026-11-28",
       "tracks": [
         {
           "label": "Mandatory title and abstract",
@@ -9250,7 +9250,7 @@
           "deadline": "2027-01-28T23:59:00-12:00",
           "source": "https://hhai-conference.org/2027/call-for-papers/",
           "status": "verified",
-          "note": "Initial proposal to present already-published journal work; not a revision or final accepted-paper upload. The current call restricts eligibility to journal articles published from January 2026 onwards and requires a three-page extended abstract excluding references. Official cutoff 23:59 AoE (UTC−12)."
+          "note": "Initial proposal to present already-published journal work; not a revision or final accepted-paper upload. The call restricts eligibility to journal articles published from January 2026 onwards and now requires a two-page extended abstract excluding references (previously recorded as three pages). Verified 28 November 2026 against the official call: https://hhai-conference.org/2027/call-for-papers/ . Official cutoff remains 28 January 2027, 23:59 AoE (UTC−12)."
         },
         {
           "label": "Workshop / interactive-event / tutorial proposals",
