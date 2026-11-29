@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "families": [
     {
       "id": "vr",
@@ -1476,7 +1476,7 @@ window.CONFERENCE_DATA = {
           "submission_months": [
             1
           ],
-          "source": "https://eurohaptics.org/ehc2026/"
+          "source": "https://eurohaptics.org/ehc2026/contribute/conference-papers/"
         },
         {
           "year": 2024,
@@ -1512,12 +1512,13 @@ window.CONFERENCE_DATA = {
         "confidence": "Low",
         "cadence_years": 2,
         "type": "Paper",
-        "basis": "Biennial recurrence retained and corroborated by the publisher's 2022, 2024 and 2026 proceedings. The latest verified event editions since 2023 (2024 and 2026) span June–July; the envelope is widened by one month to May–August 2028. The May 2022 event remains in history but is excluded from the modern event window. No submission cutoffs were retrieved from the publisher, and the organizer site could not be fetched on 2 November 2026. The existing January 2026 paper-month observation is retained as legacy evidence, not reverified in this check; December 2027–February 2028 is its one-month-expanded planning assumption, not an announced call, and correctly crosses the preceding calendar year. Submission confidence remains low; no exact 2028 event dates, location or deadline are claimed.",
+        "basis": "Biennial recurrence retained. The existing verified event observations since 2023 (2024 and 2026) span June–July; their one-month-expanded envelope remains May–August 2028. The May 2022 event remains in history but is excluded from the modern window. The official 2026 organizer archive, reverified 29 November 2026, now confirms the initial paper deadline of 23 January 2026 (extended from 19 January). Its January submission-month observation remains unchanged. Only one recent edition has a verified paper deadline, so the one-month-expanded submission assumption remains December 2027–February 2028 with low confidence, preserving the preceding-year boundary. These are estimated planning ranges, not announced 2028 dates, location or calls. The organizer site was inaccessible during the previous 2 November check; the recovered evidence now supersedes that access limitation.",
         "sources": [
           "https://link.springer.com/conference/eurohaptics",
           "https://link.springer.com/book/10.1007/978-3-031-70058-3",
           "https://link.springer.com/book/10.1007/978-3-032-32230-2",
-          "https://eurohaptics.org/ehc2026/"
+          "https://eurohaptics.org/ehc2026/",
+          "https://eurohaptics.org/ehc2026/contribute/conference-papers/"
         ]
       }
     },
@@ -10040,12 +10041,53 @@ window.CONFERENCE_DATA = {
       "end": "2026-07-09",
       "location": "Siena, Italy",
       "region": "Europe",
-      "url": "https://link.springer.com/book/10.1007/978-3-032-32230-2",
-      "event_source": "https://link.springer.com/book/10.1007/978-3-032-32230-2",
+      "url": "https://eurohaptics.org/ehc2026/",
+      "event_source": "https://eurohaptics.org/ehc2026/",
       "event_status": "verified",
-      "checked": "2026-11-02",
-      "tracks": [],
-      "note": "Historical event dates and host city verified in Springer Nature's official proceedings and corroborated by https://link.springer.com/conference/eurohaptics. Contribution deadlines were not available in the consulted publisher records; no submission dates or cutoff times are inferred. The organizer website was inaccessible during this check."
+      "checked": "2026-11-29",
+      "tracks": [
+        {
+          "label": "Regular and long papers",
+          "type": "Paper",
+          "deadline": "2026-01-23T23:59:00-12:00",
+          "source": "https://eurohaptics.org/ehc2026/contribute/conference-papers/",
+          "status": "verified",
+          "note": "Initial full-paper submission, with oral or poster presentation selected after review. Extended from 19 January to 23 January 2026. Official cutoff 11:59 PM AoE (UTC−12); archived initial call verified 29 November 2026."
+        },
+        {
+          "label": "Workshop organizer proposals",
+          "type": "Workshop",
+          "deadline": "2026-04-18T23:59:00-12:00",
+          "source": "https://eurohaptics.org/ehc2026/contribute/workshops/",
+          "status": "verified",
+          "note": "Initial full organizer proposals. Extended from 12 March to 12 April, then 18 April 2026; the final date is corroborated by the conference homepage. Official cutoff 11:59 PM AoE (UTC−12); archived initial call verified 29 November 2026."
+        },
+        {
+          "label": "Work in Progress — initial papers",
+          "type": "Poster / WiP",
+          "deadline": "2026-04-22T23:59:00-12:00",
+          "source": "https://eurohaptics.org/ehc2026/contribute/work-in-progress/",
+          "status": "verified",
+          "note": "Initial WiP paper submission for poster presentation, distinct from later accepted-material delivery. Extended from 12 April to 22 April 2026. Official cutoff 11:59 PM AoE (UTC−12); archived initial call verified 29 November 2026."
+        },
+        {
+          "label": "Hands-on demonstrations",
+          "type": "Demo",
+          "deadline": "2026-04-26T23:59:00-12:00",
+          "source": "https://eurohaptics.org/ehc2026/contribute/demos/",
+          "status": "verified",
+          "note": "Initial research demo proposals, not commercial exhibitions. Extended from 16 April to 26 April 2026. Official cutoff 11:59 PM AoE (UTC−12); archived initial call verified 29 November 2026."
+        },
+        {
+          "label": "Published Research Track — presentation proposals",
+          "type": "Contribution / application",
+          "deadline": "2026-04-30T23:59:00-12:00",
+          "source": "https://eurohaptics.org/ehc2026/contribute/published-research-track/",
+          "status": "verified",
+          "note": "Initial application to present already-published journal research as a poster at the conference, not a journal submission. Extended from 15 March to 30 April 2026; the final date is corroborated by the conference homepage. Official cutoff 11:59 PM AoE (UTC−12); archived initial call verified 29 November 2026."
+        }
+      ],
+      "note": "Historical event dates and Siena host city previously verified in Springer Nature's official proceedings: https://link.springer.com/book/10.1007/978-3-032-32230-2 . On 29 November 2026, the official organizer archive became accessible and corroborated the 6–9 July main conference dates; five initial contribution calls and their extensions were recovered from dedicated pages. The 10–12 July summer school is separate. No notifications, camera-ready uploads, presentation-material delivery or volunteer applications are recorded."
     },
     {
       "id": "eurohaptics2024",
