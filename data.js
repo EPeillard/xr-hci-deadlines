@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "families": [
     {
       "id": "vr",
@@ -9163,7 +9163,7 @@ window.CONFERENCE_DATA = {
       "url": "https://2027.hci.international/",
       "event_source": "https://2027.hci.international/deadlines.html",
       "event_status": "verified",
-      "checked": "2026-11-01",
+      "checked": "2026-11-30",
       "tracks": [
         {
           "label": "Regular paper proposals",
@@ -9200,10 +9200,10 @@ window.CONFERENCE_DATA = {
         {
           "label": "Workshop organizer proposals",
           "type": "Workshop",
-          "date": "2026-11-30",
+          "date": "2026-12-15",
           "source": "https://2027.hci.international/workshops.html",
           "status": "verified",
-          "note": "Initial 2–3-page organizer proposal, independently corroborated by https://2027.hci.international/deadlines.html. Organizer specifies AoE (UTC−12), but no exact cutoff hour was verified; date-only precision retained. Workshop contributions are not automatically included in the conference proceedings."
+          "note": "Initial 2–3-page organizer proposal. Extended from 30 November to 15 December 2026, verified 30 November 2026 on the dedicated call and corroborated by https://2027.hci.international/deadlines.html. Organizer specifies AoE (UTC−12), but no exact cutoff hour is published; date-only precision retained. Workshop contributions are not automatically included in the conference proceedings."
         }
       ],
       "note": "Shared dates for HCII thematic areas/affiliated conferences, including VAMR and EPCE. Initial proposal deadlines only; subsequent accepted full-text/poster preparation dates intentionally excluded."
