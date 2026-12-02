@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "families": [
     {
       "id": "vr",
@@ -5575,7 +5575,7 @@
       "location": "Seoul, South Korea",
       "region": "Outside Europe",
       "url": "https://2027.ieee-icra.org/",
-      "checked": "2026-11-27",
+      "checked": "2026-12-02",
       "tracks": [
         {
           "label": "Papers",
@@ -5596,9 +5596,9 @@
         {
           "label": "Community Building Day — proposals",
           "type": "Contribution / application",
-          "deadline": "2026-11-30T23:59:00-08:00",
-          "source": "https://2027.ieee-icra.org/announcements/call-for-community-building-day/",
-          "note": "Submissions open 20 October 2026. Community Building Day on 26 May 2027; deadline explicitly 23:59 PST.",
+          "deadline": "2026-12-18T23:59:00-08:00",
+          "source": "https://2027.ieee-icra.org/announcements/call-for-community-building-day-submission-deadline-extended/",
+          "note": "Submissions open 20 October 2026. Extended from 30 November 2026 (23:59 PST) to 18 December 2026 (23:59 PST), announced 1 December and verified 2 December 2026. The new announcement and dedicated call agree that Community Building Day is on 27 May 2027, superseding the previously recorded 26 May date. Dedicated call: https://2027.ieee-icra.org/contribute/call-for-community-building-day/ . Previous announcement retained for provenance: https://2027.ieee-icra.org/announcements/call-for-community-building-day/ .",
           "status": "verified"
         },
         {
