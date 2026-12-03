@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "families": [
     {
       "id": "vr",
@@ -2167,7 +2167,7 @@ window.CONFERENCE_DATA = {
       "url": "https://iss.acm.org/",
       "why": "Interactive surfaces, spatial computing and embodied interaction.",
       "kind": "Conference",
-      "verified": false,
+      "verified": true,
       "impact": {
         "status": "verified",
         "label": "Journal published",
@@ -2178,6 +2178,14 @@ window.CONFERENCE_DATA = {
         "note": "Conference-level classification; does not rate individual papers or adjunct tracks."
       },
       "history": [
+        {
+          "year": 2027,
+          "event_months": [
+            11
+          ],
+          "submission_months": [],
+          "source": "https://iss.acm.org/"
+        },
         {
           "year": 2026,
           "event_months": [
@@ -2202,23 +2210,24 @@ window.CONFERENCE_DATA = {
         }
       ],
       "forecast": {
-        "year": 2027,
+        "year": 2028,
         "event": {
-          "start": "2027-09-01",
-          "end": "2027-12-31",
+          "start": "2028-09-01",
+          "end": "2028-12-31",
           "precision": "month"
         },
         "submission": {
-          "start": "2027-01-01",
-          "end": "2027-08-31",
+          "start": "2028-01-01",
+          "end": "2028-08-31",
           "precision": "month"
         },
         "status": "estimated",
         "confidence": "Low",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Annual planning assumption, not an announced 2027 edition. The October 2024 and November 2026 event months are pooled and widened one month. Initial paper rounds observed in February and July 2024 are widened one month; this broad envelope covers distinct possible rounds, not continuous submissions. The steering committee explicitly postponed the 2025 conference to 2026 while retaining a journal special issue, so no 2025 conference edition is invented. This interruption and the sparse event history keep confidence low.",
+        "basis": "Annual-cycle planning forecast now concerns 2028 because the steering committee has announced ISS 2027 in Banff, 13–17 November. The latest three announced editions (2027, 2026 and 2024) have October–November event months, widened by one month to September–December. Previously recorded February/July initial-paper observations are widened to January–August in the same submission year; this broad envelope covers possible separate rounds, not continuous submissions. No 2027 contribution cutoff was verified and no 2028 edition or call is announced. The 2025 conference was postponed to 2026, so no 2025 event is invented. Sparse submission history and the interruption keep confidence low. Official sources consulted 3 December 2026.",
         "sources": [
+          "https://iss.acm.org/",
           "https://iss2024.acm.org/",
           "https://iss2024.acm.org/track/iss-2024-papers",
           "https://iss.acm.org/2025/",
@@ -10330,6 +10339,37 @@ window.CONFERENCE_DATA = {
         ]
       },
       "note": "Paris and exact dates 27–31 August 2028 announced by the official ECVP series. No submission cutoff or precise venue within Paris is inferred."
+    },
+    {
+      "id": "iss2027",
+      "family_id": "iss",
+      "year": 2027,
+      "start": "2027-11-13",
+      "end": "2027-11-17",
+      "location": "Banff, Alberta, Canada",
+      "region": "Outside Europe",
+      "url": "https://iss.acm.org/2027/",
+      "event_source": "https://iss.acm.org/",
+      "event_status": "verified",
+      "checked": "2026-12-03",
+      "tracks": [],
+      "note": "The official ISS steering committee announces 13–17 November 2027 in Banff, Alberta, Canada. This replaces the previous editorial event window (September–December 2027); no exact contribution deadlines are inferred. The linked edition site was inaccessible during this check, so submission dates remain an editorial estimate. City coordinates are not added by this data-only maintenance; an unmatched location remains in the map's unplaced list. Verified 3 December 2026.",
+      "estimated_submission": {
+        "start": "2027-01-01",
+        "end": "2027-08-31",
+        "precision": "month",
+        "status": "estimated",
+        "type": "Paper",
+        "confidence": "Low",
+        "basis": "Retains the previous 2027 submission estimate: previously recorded February/July initial-paper rounds widened by one month to January–August for the annual cycle. This envelope covers separate possible rounds, not a continuous call. Official event dates are now announced but no 2027 submission cutoff was verified; the linked edition site was inaccessible. This is planning guidance, not an announced deadline.",
+        "sources": [
+          "https://iss.acm.org/",
+          "https://iss2024.acm.org/",
+          "https://iss2024.acm.org/track/iss-2024-papers",
+          "https://iss.acm.org/2025/",
+          "https://iss.acm.org/2026/"
+        ]
+      }
     }
   ],
   "journals": [
