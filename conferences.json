@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "families": [
     {
       "id": "vr",
@@ -5879,8 +5879,25 @@
       "location": "Turin, Italy",
       "region": "Europe",
       "url": "https://iss.acm.org/2026/",
-      "checked": "2026-10-13",
-      "tracks": [],
+      "checked": "2026-12-04",
+      "tracks": [
+        {
+          "label": "Workshop proposals (extended)",
+          "type": "Workshop",
+          "date": "2026-07-29",
+          "source": "https://iss.acm.org/2026/authors/workshops/",
+          "status": "verified",
+          "note": "Initial proposal submission, extended from 22 July to 29 July 2026 according to the official dates index (https://www.iss.acm.org/2026/); the dedicated call confirms 29 July (AoE). No numeric cutoff hour was verified; date-only precision retained. Verified 4 December 2026."
+        },
+        {
+          "label": "Tutorial proposals (extended)",
+          "type": "Tutorial",
+          "date": "2026-07-29",
+          "source": "https://iss.acm.org/2026/authors/tutorials/",
+          "status": "verified",
+          "note": "Initial proposal submission, extended from 22 July to 29 July 2026 according to the official dates index (https://www.iss.acm.org/2026/); the dedicated call confirms 29 July (AoE). No numeric cutoff hour was verified; date-only precision retained. Verified 4 December 2026."
+        }
+      ],
       "event_status": "verified",
       "estimated_submission": {
         "start": "2026-02-01",
@@ -5888,7 +5905,8 @@
         "precision": "month",
         "status": "estimated",
         "basis": "Approximation for possible winter and summer rounds; the submission window has passed."
-      }
+      },
+      "note": "Official archive checked 4 December 2026. Workshop and tutorial initial proposals are recorded separately. Other archived submission dates remain incomplete because the date tables are not fully readable in the consulted pages; the existing estimated paper window is retained, not upgraded to an announced deadline. Reviews, revisions, final materials, registration and suggested workshop-participant timelines are excluded."
     },
     {
       "id": "vr2023",
