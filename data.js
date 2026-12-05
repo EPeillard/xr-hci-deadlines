@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "families": [
     {
       "id": "vr",
@@ -8727,14 +8727,14 @@ window.CONFERENCE_DATA = {
       "url": "https://ahfe.org/",
       "event_source": "https://ahfe.org/",
       "event_status": "verified",
-      "checked": "2026-10-26",
+      "checked": "2026-12-05",
       "tracks": [
         {
           "label": "Paper presentations — initial abstracts",
           "type": "Paper",
-          "date": "2026-12-04",
+          "date": "2026-12-18",
           "source": "https://ahfe.org/submissions.html",
-          "note": "500-word abstract for paper presentation; full proceedings paper is optional. No cutoff time/timezone verified.",
+          "note": "500-word abstract for paper presentation; full proceedings paper is optional. No cutoff time/timezone verified. Extended from 4 December 2026 to 18 December 2026 on the official submission page, verified 5 December 2026.",
           "status": "verified"
         },
         {
@@ -8756,9 +8756,9 @@ window.CONFERENCE_DATA = {
         {
           "label": "Tutorial proposals",
           "type": "Tutorial",
-          "date": "2026-12-04",
+          "date": "2026-12-18",
           "source": "https://ahfe.org/submissions.html",
-          "note": "300-word proposal with audience, objectives and presenter biography. No cutoff time/timezone verified.",
+          "note": "300-word proposal with audience, objectives and presenter biography. No cutoff time/timezone verified. Extended from 4 December 2026 to 18 December 2026 on the official submission page, verified 5 December 2026.",
           "status": "verified"
         }
       ],
