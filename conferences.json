@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "families": [
     {
       "id": "vr",
@@ -2207,6 +2207,17 @@
             7
           ],
           "source": "https://iss2024.acm.org/track/iss-2024-papers"
+        },
+        {
+          "year": 2023,
+          "event_months": [
+            11
+          ],
+          "submission_months": [
+            2,
+            7
+          ],
+          "source": "https://iss2023.acm.org/track/iss-2023-papers"
         }
       ],
       "forecast": {
@@ -10388,6 +10399,70 @@
           "https://iss.acm.org/2026/"
         ]
       }
+    },
+    {
+      "id": "iss2023",
+      "family_id": "iss",
+      "year": 2023,
+      "start": "2023-11-05",
+      "end": "2023-11-08",
+      "location": "Pittsburgh, PA, USA",
+      "region": "Outside Europe",
+      "url": "https://iss2023.acm.org/",
+      "event_source": "https://iss2023.acm.org/",
+      "event_status": "verified",
+      "checked": "2026-12-06",
+      "tracks": [
+        {
+          "label": "Full papers — February round",
+          "type": "Paper",
+          "date": "2023-02-15",
+          "source": "https://iss2023.acm.org/track/iss-2023-papers",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12), but no numeric cutoff hour was verified; date-only precision retained. Initial contribution submission; reviews, revisions, final materials and registration are excluded. Verified 6 December 2026."
+        },
+        {
+          "label": "Full papers — July round",
+          "type": "Paper",
+          "date": "2023-07-01",
+          "source": "https://iss2023.acm.org/track/iss-2023-papers",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12), but no numeric cutoff hour was verified; date-only precision retained. Initial contribution submission; reviews, revisions, final materials and registration are excluded. Verified 6 December 2026."
+        },
+        {
+          "label": "Workshop proposals",
+          "type": "Workshop",
+          "date": "2023-07-07",
+          "source": "https://iss2023.acm.org/track/iss-2023-workshops",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12), but no numeric cutoff hour was verified; date-only precision retained. Initial contribution submission; reviews, revisions, final materials and registration are excluded. Verified 6 December 2026."
+        },
+        {
+          "label": "Tutorial proposals",
+          "type": "Tutorial",
+          "date": "2023-07-07",
+          "source": "https://iss2023.acm.org/track/iss-2023-tutorials",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12), but no numeric cutoff hour was verified; date-only precision retained. Initial contribution submission; reviews, revisions, final materials and registration are excluded. Verified 6 December 2026."
+        },
+        {
+          "label": "Posters",
+          "type": "Poster / WiP",
+          "date": "2023-08-15",
+          "source": "https://iss2023.acm.org/track/iss-2023-posters",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12), but no numeric cutoff hour was verified; date-only precision retained. Initial contribution submission; reviews, revisions, final materials and registration are excluded. Verified 6 December 2026."
+        },
+        {
+          "label": "Demos",
+          "type": "Demo",
+          "date": "2023-08-15",
+          "source": "https://iss2023.acm.org/track/iss-2023-demos",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12), but no numeric cutoff hour was verified; date-only precision retained. Initial contribution submission; reviews, revisions, final materials and registration are excluded. Verified 6 December 2026."
+        }
+      ],
+      "note": "Official edition archive records 5–8 November 2023 in Pittsburgh; this inclusive event span includes workshops and tutorials on 5 November, whereas the series overview lists 6–8 November. February and July are separate initial paper rounds accepting new work. The Doctoral Symposium deadline is not recorded: its call body says 15 August 2023 but its Important Dates timeline says 25 August 2023, with no explicit extension explanation (https://iss2023.acm.org/track/iss-2023-doctoral-symposium). This unresolved discrepancy was checked 6 December 2026. Other initial tracks are preserved at date-only AoE precision. The older 2023 observation does not alter the forecast based on the latest three announced editions (2027, 2026 and 2024)."
     }
   ],
   "journals": [
