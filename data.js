@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "families": [
     {
       "id": "vr",
@@ -262,8 +262,10 @@ window.CONFERENCE_DATA = {
           "event_months": [
             10
           ],
-          "submission_months": [],
-          "source": "https://vrst.acm.org/vrst2023/"
+          "submission_months": [
+            6
+          ],
+          "source": "https://vrst.acm.org/vrst2023/submitting/"
         }
       ],
       "forecast": {
@@ -6279,10 +6281,44 @@ window.CONFERENCE_DATA = {
       "location": "Christchurch, New Zealand",
       "region": "Outside Europe",
       "url": "https://vrst.acm.org/vrst2023/",
-      "checked": "2026-10-13",
-      "tracks": [],
+      "checked": "2026-12-08",
+      "tracks": [
+        {
+          "label": "Mandatory title, abstract and author list",
+          "type": "Abstract",
+          "deadline": "2023-06-12T23:59:00-12:00",
+          "source": "https://vrst.acm.org/vrst2023/submitting/",
+          "status": "verified",
+          "note": "Official archive explicitly specifies 23:59 AoE (UTC−12). Initial contribution submission; the later 14 August revised-paper / paper-track referral milestone is excluded. Verified 8 December 2026."
+        },
+        {
+          "label": "Papers — initial submission",
+          "type": "Paper",
+          "deadline": "2023-06-20T23:59:00-12:00",
+          "source": "https://vrst.acm.org/vrst2023/submitting/",
+          "status": "verified",
+          "note": "Official archive explicitly specifies 23:59 AoE (UTC−12). Initial contribution submission; the later 14 August revised-paper / paper-track referral milestone is excluded. Verified 8 December 2026."
+        },
+        {
+          "label": "Posters — initial submission",
+          "type": "Poster / WiP",
+          "deadline": "2023-07-02T23:59:00-12:00",
+          "source": "https://vrst.acm.org/vrst2023/submitting/",
+          "status": "verified",
+          "note": "Official archive explicitly specifies 23:59 AoE (UTC−12). Initial contribution submission; the later 14 August revised-paper / paper-track referral milestone is excluded. Verified 8 December 2026."
+        },
+        {
+          "label": "Demonstrations — initial submission",
+          "type": "Demo",
+          "deadline": "2023-07-02T23:59:00-12:00",
+          "source": "https://vrst.acm.org/vrst2023/submitting/",
+          "status": "verified",
+          "note": "Official archive explicitly specifies 23:59 AoE (UTC−12). Initial contribution submission; the later 14 August revised-paper / paper-track referral milestone is excluded. Verified 8 December 2026."
+        }
+      ],
       "event_status": "verified",
-      "event_source": "https://vrst.acm.org/vrst2023/"
+      "event_source": "https://vrst.acm.org/vrst2023/",
+      "note": "Official archive checked 8 December 2026: event dates and location reconfirmed; initial paper abstract, paper, poster and demo deadlines restored. Source: https://vrst.acm.org/vrst2023/submitting/ ."
     },
     {
       "id": "vrst2024",
