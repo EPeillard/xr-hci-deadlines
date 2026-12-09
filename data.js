@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "families": [
     {
       "id": "vr",
@@ -6212,19 +6212,44 @@ window.CONFERENCE_DATA = {
       "location": "Sydney, Australia",
       "region": "Outside Europe",
       "url": "https://sui.acm.org/2023/",
-      "checked": "2026-10-13",
+      "checked": "2026-12-09",
       "tracks": [
         {
           "label": "Papers (extended)",
           "type": "Paper",
           "source": "https://sui.acm.org/2023/",
           "status": "verified",
-          "note": "",
+          "note": "Extended from 23 June to 30 June 2023, 23:59 AoE (UTC−12), as announced on the official archive homepage and confirmed by https://sui.acm.org/2023/papers . Extension history verified 9 December 2026.",
           "deadline": "2023-06-30T23:59:00-12:00"
+        },
+        {
+          "label": "Posters — initial submission",
+          "type": "Poster / WiP",
+          "deadline": "2023-08-20T23:59:00-12:00",
+          "source": "https://sui.acm.org/2023/posters",
+          "status": "verified",
+          "note": "Initial two-page abstract and supporting poster/demo materials. Official archive explicitly specifies 23:59 AoE (UTC−12). Verified 9 December 2026; later final uploads and author registration excluded."
+        },
+        {
+          "label": "Demonstrations — initial submission",
+          "type": "Demo",
+          "deadline": "2023-08-20T23:59:00-12:00",
+          "source": "https://sui.acm.org/2023/posters",
+          "status": "verified",
+          "note": "Initial two-page abstract and supporting poster/demo materials. Official archive explicitly specifies 23:59 AoE (UTC−12). Verified 9 December 2026; later final uploads and author registration excluded."
+        },
+        {
+          "label": "Workshop and special-topic session organizer proposals",
+          "type": "Workshop",
+          "date": "2023-04-16",
+          "source": "https://sui.acm.org/2023/workshops",
+          "status": "verified",
+          "note": "Initial organizer proposal. Official archive publishes a date without a cutoff hour or timezone; date-only precision retained. Verified 9 December 2026. Individual workshop paper deadlines require their own calls and are not inferred from the organizer timetable."
         }
       ],
       "event_status": "verified",
-      "event_source": "https://sui.acm.org/2023/"
+      "event_source": "https://sui.acm.org/2023/",
+      "note": "Official archive checked 9 December 2026: event dates/location reconfirmed; missing initial poster, demo and workshop/special-session proposal calls restored. Sources: https://sui.acm.org/2023/ , https://sui.acm.org/2023/posters , https://sui.acm.org/2023/workshops ."
     },
     {
       "id": "sui2024",
