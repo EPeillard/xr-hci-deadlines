@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "families": [
     {
       "id": "vr",
@@ -2185,8 +2185,11 @@
           "event_months": [
             11
           ],
-          "submission_months": [],
-          "source": "https://iss.acm.org/"
+          "submission_months": [
+            2,
+            6
+          ],
+          "source": "https://iss.acm.org/2027/"
         },
         {
           "year": 2026,
@@ -2238,13 +2241,14 @@
         "confidence": "Low",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Annual-cycle planning forecast now concerns 2028 because the steering committee has announced ISS 2027 in Banff, 13–17 November. The latest three announced editions (2027, 2026 and 2024) have October–November event months, widened by one month to September–December. Previously recorded February/July initial-paper observations are widened to January–August in the same submission year; this broad envelope covers possible separate rounds, not continuous submissions. No 2027 contribution cutoff was verified and no 2028 edition or call is announced. The 2025 conference was postponed to 2026, so no 2025 event is invented. Sparse submission history and the interruption keep confidence low. Official sources consulted 3 December 2026.",
+        "basis": "Annual-cycle planning forecast concerns 2028. Latest three announced editions are 2027, 2026 and 2024: October–November event months widened by one month to September–December. Initial-paper observations now include verified 18 February / 24 June 2027 and 12 February / 22 July 2026, alongside February/July 2024; their February–July month envelope widens to January–August in the same submission year. This covers separate possible rounds, not continuous submissions. No 2028 edition or call is announced. The 2025 conference was postponed to 2026, so no 2025 event is invented; the interruption and limited modern history keep confidence Low. 2026/2027 official date tables verified 10 December 2026.",
         "sources": [
           "https://iss.acm.org/",
           "https://iss2024.acm.org/",
           "https://iss2024.acm.org/track/iss-2024-papers",
           "https://iss.acm.org/2025/",
-          "https://iss.acm.org/2026/"
+          "https://iss.acm.org/2026/",
+          "https://iss.acm.org/2027/"
         ]
       },
       "logo": {
@@ -5892,7 +5896,7 @@
       "location": "Turin, Italy",
       "region": "Europe",
       "url": "https://iss.acm.org/2026/",
-      "checked": "2026-12-04",
+      "checked": "2026-12-10",
       "tracks": [
         {
           "label": "Workshop proposals (extended)",
@@ -5909,17 +5913,50 @@
           "source": "https://iss.acm.org/2026/authors/tutorials/",
           "status": "verified",
           "note": "Initial proposal submission, extended from 22 July to 29 July 2026 according to the official dates index (https://www.iss.acm.org/2026/); the dedicated call confirms 29 July (AoE). No numeric cutoff hour was verified; date-only precision retained. Verified 4 December 2026."
+        },
+        {
+          "label": "Full papers — winter round",
+          "type": "Paper",
+          "date": "2026-02-12",
+          "source": "https://iss.acm.org/2026/",
+          "status": "verified",
+          "note": "Initial contribution cutoff read from the official dates table, including its HTML time datetime attributes, verified 10 December 2026. AoE (UTC−12); no numeric cutoff hour published, so date-only precision retained. Separate initial submission round, not a revision deadline. Dedicated call: https://iss.acm.org/2026/authors/papers/ ."
+        },
+        {
+          "label": "Full papers — summer round",
+          "type": "Paper",
+          "date": "2026-07-22",
+          "source": "https://iss.acm.org/2026/",
+          "status": "verified",
+          "note": "Initial contribution cutoff read from the official dates table, including its HTML time datetime attributes, verified 10 December 2026. AoE (UTC−12); no numeric cutoff hour published, so date-only precision retained. Separate initial submission round, not a revision deadline. Dedicated call: https://iss.acm.org/2026/authors/papers/ ."
+        },
+        {
+          "label": "Posters (extended)",
+          "type": "Poster / WiP",
+          "date": "2026-09-25",
+          "source": "https://iss.acm.org/2026/",
+          "status": "verified",
+          "note": "Initial contribution cutoff read from the official dates table, including its HTML time datetime attributes, verified 10 December 2026. AoE (UTC−12); no numeric cutoff hour published, so date-only precision retained. Extended from 18 September to 25 September 2026. The dedicated call body still lists 18 September; the central table explicitly marks the extension. Dedicated call: https://iss.acm.org/2026/authors/posters/ ."
+        },
+        {
+          "label": "Demonstrations (extended)",
+          "type": "Demo",
+          "date": "2026-09-25",
+          "source": "https://iss.acm.org/2026/",
+          "status": "verified",
+          "note": "Initial contribution cutoff read from the official dates table, including its HTML time datetime attributes, verified 10 December 2026. AoE (UTC−12); no numeric cutoff hour published, so date-only precision retained. Extended from 18 September to 25 September 2026. The dedicated call body still lists 18 September; the central table explicitly marks the extension. Dedicated call: https://iss.acm.org/2026/authors/demos/ ."
+        },
+        {
+          "label": "Doctoral Symposium (extended)",
+          "type": "Doctoral",
+          "date": "2026-09-25",
+          "source": "https://iss.acm.org/2026/",
+          "status": "verified",
+          "note": "Initial contribution cutoff read from the official dates table, including its HTML time datetime attributes, verified 10 December 2026. AoE (UTC−12); no numeric cutoff hour published, so date-only precision retained. Extended from 18 September to 25 September 2026. The dedicated call body still lists 18 September; the central table explicitly marks the extension. Dedicated call: https://iss.acm.org/2026/authors/doctoral/ ."
         }
       ],
       "event_status": "verified",
-      "estimated_submission": {
-        "start": "2026-02-01",
-        "end": "2026-07-31",
-        "precision": "month",
-        "status": "estimated",
-        "basis": "Approximation for possible winter and summer rounds; the submission window has passed."
-      },
-      "note": "Official archive checked 4 December 2026. Workshop and tutorial initial proposals are recorded separately. Other archived submission dates remain incomplete because the date tables are not fully readable in the consulted pages; the existing estimated paper window is retained, not upgraded to an announced deadline. Reviews, revisions, final materials, registration and suggested workshop-participant timelines are excluded."
+      "note": "Official archive checked 10 December 2026. Initial paper rounds and extended poster, demo and doctoral calls restored from the official dates table (HTML time datetime values rendered by lib/utils.js). The former estimated paper window, February–July 2026 (month precision; approximation for possible winter/summer rounds), is superseded by exact 12 February and 22 July cutoffs. Workshop/tutorial tracks and their extension history are preserved. Reviews, revisions, final materials, registration and suggested workshop-participant timelines remain excluded."
     },
     {
       "id": "vr2023",
@@ -10441,25 +10478,26 @@
       "url": "https://iss.acm.org/2027/",
       "event_source": "https://iss.acm.org/",
       "event_status": "verified",
-      "checked": "2026-12-03",
-      "tracks": [],
-      "note": "The official ISS steering committee announces 13–17 November 2027 in Banff, Alberta, Canada. This replaces the previous editorial event window (September–December 2027); no exact contribution deadlines are inferred. The linked edition site was inaccessible during this check, so submission dates remain an editorial estimate. City coordinates are not added by this data-only maintenance; an unmatched location remains in the map's unplaced list. Verified 3 December 2026.",
-      "estimated_submission": {
-        "start": "2027-01-01",
-        "end": "2027-08-31",
-        "precision": "month",
-        "status": "estimated",
-        "type": "Paper",
-        "confidence": "Low",
-        "basis": "Retains the previous 2027 submission estimate: previously recorded February/July initial-paper rounds widened by one month to January–August for the annual cycle. This envelope covers separate possible rounds, not a continuous call. Official event dates are now announced but no 2027 submission cutoff was verified; the linked edition site was inaccessible. This is planning guidance, not an announced deadline.",
-        "sources": [
-          "https://iss.acm.org/",
-          "https://iss2024.acm.org/",
-          "https://iss2024.acm.org/track/iss-2024-papers",
-          "https://iss.acm.org/2025/",
-          "https://iss.acm.org/2026/"
-        ]
-      }
+      "checked": "2026-12-10",
+      "tracks": [
+        {
+          "label": "Full papers — first round",
+          "type": "Paper",
+          "date": "2027-02-18",
+          "source": "https://iss.acm.org/2027/",
+          "status": "verified",
+          "note": "Initial paper submission round announced in the official dates table updated 9 December 2026; verified 10 December 2026 from the HTML time datetime attribute rendered by https://iss.acm.org/2027/lib/utils.js . AoE (UTC−12), with no numeric cutoff hour published; date-only precision retained. Reviews, minor revisions and final uploads are not initial submissions."
+        },
+        {
+          "label": "Full papers — second round",
+          "type": "Paper",
+          "date": "2027-06-24",
+          "source": "https://iss.acm.org/2027/",
+          "status": "verified",
+          "note": "Initial paper submission round announced in the official dates table updated 9 December 2026; verified 10 December 2026 from the HTML time datetime attribute rendered by https://iss.acm.org/2027/lib/utils.js . AoE (UTC−12), with no numeric cutoff hour published; date-only precision retained. Reviews, minor revisions and final uploads are not initial submissions."
+        }
+      ],
+      "note": "The official ISS steering committee announces 13–17 November 2027 in Banff, Alberta, Canada. This replaces the previous editorial event window (September–December 2027); no exact contribution deadlines are inferred. The linked edition site was inaccessible during this check, so submission dates remain an editorial estimate. City coordinates are not added by this data-only maintenance; an unmatched location remains in the map's unplaced list. Verified 3 December 2026. Update verified 10 December 2026: the accessible edition site now announces initial paper cutoffs on 18 February and 24 June 2027. These supersede the former estimated January–August 2027 paper envelope (month precision, Low confidence, based on previously recorded February/July rounds widened by one month; sources retained in the family forecast). Other contribution dates remain TBA; no dates are inferred for them."
     },
     {
       "id": "iss2023",
