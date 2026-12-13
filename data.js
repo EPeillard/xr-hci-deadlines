@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "families": [
     {
       "id": "vr",
@@ -7205,7 +7205,7 @@ window.CONFERENCE_DATA = {
       "region": "Outside Europe",
       "url": "https://augmented-humans.org/",
       "event_source": "https://augmented-humans.org/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-13",
       "event_status": "verified",
       "tracks": [
         {
@@ -7223,9 +7223,17 @@ window.CONFERENCE_DATA = {
           "source": "https://augmented-humans.org/call-for-poster-demo/",
           "note": "One joint track with poster-only or poster-plus-demo-booth presentation styles; up to four pages excluding references and supplementary material. Official AoE (UTC−12) date; exact cutoff hour is not specified.",
           "status": "verified"
+        },
+        {
+          "label": "Workshop organizer proposals",
+          "type": "Workshop",
+          "date": "2027-01-18",
+          "source": "https://augmented-humans.org/call-for-workshop/",
+          "status": "verified",
+          "note": "Initial non-anonymous workshop proposal, up to four single-column pages excluding references and author biographies. Official AoE (UTC−12) date, without a numeric cutoff hour; date-only precision retained. Announced on the conference homepage on 11 December 2026 and verified 13 December 2026 against the dedicated call. Later notifications and camera-ready/TAPS uploads are not initial submissions."
         }
       ],
-      "note": "Poster and demo submissions share a single initial contribution track. Workshop proposal deadline remains TBA on https://augmented-humans.org/call-for-workshop/ (checked November 10, 2026)."
+      "note": "Poster and demo submissions share a single initial contribution track. The workshop proposal deadline was still TBA when checked on 10 November 2026 at https://augmented-humans.org/call-for-workshop/ . The official homepage announced the call on 11 December 2026; the dedicated call now confirms 18 January 2027 (AoE), verified 13 December 2026. Historical paper observations and the paper-only forecast are unchanged."
     },
     {
       "id": "eurographics2027",
