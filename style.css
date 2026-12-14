@@ -38,3 +38,38 @@
 .nearby-links{display:flex;flex-wrap:wrap;gap:6px}
 .nearby-links>a{display:inline-block;padding:6px 9px;border:1px solid var(--line);border-radius:4px;background:var(--mint);font-size:11px;line-height:1.4}
 .nearby-note{font-size:10px;line-height:1.5;color:var(--muted);max-width:430px;margin:8px 0}
+
+/* Étienne Peillard — professional palette shared by the three venue views. */
+:root{--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--accent:#4f46e5;--accent-dark:#3730a3;--accent-soft:#eef2ff;--bg:#f8fafc;--green:var(--accent-dark);--mint:var(--accent-soft)}
+body{line-height:1.45}
+header{gap:16px}
+.brand small{color:var(--muted)}
+.page-title{padding:clamp(16px,2.4vw,27px);background:#fff;border:1px solid var(--line);border-radius:18px}
+h1{font-size:clamp(25px,3vw,40px);font-weight:780;line-height:1.08;letter-spacing:-.035em}
+.page-title p{margin-top:7px}
+a:hover{color:var(--accent-dark)}
+:where(a,button,input,select,summary,[tabindex]):focus-visible{outline:2px solid var(--accent)}
+input[type=search],select{border-radius:8px}
+.tag{background:var(--bg);color:var(--muted);border-color:var(--line);border-radius:999px}
+.tag[aria-pressed=true],.tag:hover{border-color:var(--accent)}
+.tabs button[aria-pressed=true]{border-color:var(--accent)}
+input[type=checkbox]{accent-color:var(--accent)}
+.switches button,.year-navigation button{border-radius:8px}
+#subscribe:enabled,.subscription-actions button{background:var(--accent);border-color:var(--accent);color:#fff}
+#subscribe:enabled:hover,.subscription-actions button:hover{background:var(--accent-dark)}
+.table-wrap,.method,.month,#subscription-dialog{border-radius:14px}
+th,#subscription-url{background:var(--bg)}
+tbody tr:hover{background:#f8faff}
+.star,.venue-info-button{color:var(--muted)}
+.calitem{--date-color:#3730a3;--date-rgb:55,48,163;--date-bg:#eef2ff}
+.calitem.call{--date-color:#315f94;--date-rgb:49,95,148;--date-bg:#f3f6fa}
+.calendar-legend .legend-event{color:var(--accent-dark)}
+#subscription-dialog::backdrop{background:#0f172a66}
+body #world-map,body .map-sidebar{border-radius:14px}
+body #world-map,body .map-sidebar h2{background:var(--bg)}
+body .map-card-actions button{border-color:#c7d2fe}
+body .map-card:has(button[aria-current=true]){background:var(--accent-soft)}
+body .map-pin{border-color:var(--accent);color:var(--accent-dark);box-shadow:0 1px 5px #0f172a40}
+body .map-cluster .map-pin{background:var(--accent);border-color:#c7d2fe;box-shadow:0 0 0 4px #eef2ffaa}
+body .leaflet-control-attribution a,body .map-popup-item a[target=_blank]{color:var(--accent-dark)}
+@media(max-width:700px){header,.tabs{flex-wrap:wrap}.page-title{flex-wrap:wrap;gap:8px}.page-title>span{max-width:none;text-align:left}}
