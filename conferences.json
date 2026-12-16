@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "families": [
     {
       "id": "vr",
@@ -4223,32 +4223,59 @@
             7
           ],
           "submission_months": [
-            10
+            10,
+            4
           ],
           "source": "https://2027.hci.international/deadlines.html"
+        },
+        {
+          "year": 2026,
+          "event_months": [
+            7
+          ],
+          "submission_months": [
+            10,
+            3
+          ],
+          "source": "https://2026.hci.international/submissions.html"
+        },
+        {
+          "year": 2025,
+          "event_months": [
+            6
+          ],
+          "submission_months": [
+            10,
+            3
+          ],
+          "source": "https://2025.hci.international/submissions.html"
         }
       ],
       "forecast": {
         "year": 2028,
         "event": {
-          "start": "2028-06-01",
+          "start": "2028-05-01",
           "end": "2028-08-31",
           "precision": "month"
         },
         "submission": {
           "start": "2027-09-01",
-          "end": "2027-11-30",
+          "end": "2028-05-31",
           "precision": "month"
         },
         "status": "estimated",
-        "confidence": "Low",
+        "confidence": "Moderate",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Annual-cycle planning assumption for the established HCII series. One checked edition: July 2027 event and October 2026 initial paper proposal, widened one month while preserving prior-year offset. The January full text after proposal acceptance is not a new contribution deadline and is excluded. No 2028 dates verified.",
+        "basis": "Annual series; the latest three verified editions (2025–2027) took place in June–July. Regular initial paper proposals fell in October of the preceding year and late-breaking initial paper proposals in March–April of the event year. Month envelopes widened by one month, preserving the year offset. The submission range covers distinct rounds, not a continuous call. Post-acceptance full texts and non-paper tracks are excluded. No 2028 dates are announced in these sources.",
         "sources": [
           "https://2027.hci.international/",
           "https://2027.hci.international/deadlines.html",
-          "https://2027.hci.international/about.html"
+          "https://2027.hci.international/latebreakingpaper.html",
+          "https://2026.hci.international/",
+          "https://2026.hci.international/submissions.html",
+          "https://2025.hci.international/",
+          "https://2025.hci.international/submissions.html"
         ]
       }
     },
@@ -9315,7 +9342,7 @@
       "url": "https://2027.hci.international/",
       "event_source": "https://2027.hci.international/deadlines.html",
       "event_status": "verified",
-      "checked": "2026-11-30",
+      "checked": "2026-12-16",
       "tracks": [
         {
           "label": "Regular paper proposals",
@@ -9356,9 +9383,153 @@
           "source": "https://2027.hci.international/workshops.html",
           "status": "verified",
           "note": "Initial 2–3-page organizer proposal. Extended from 30 November to 15 December 2026, verified 30 November 2026 on the dedicated call and corroborated by https://2027.hci.international/deadlines.html. Organizer specifies AoE (UTC−12), but no exact cutoff hour is published; date-only precision retained. Workshop contributions are not automatically included in the conference proceedings."
+        },
+        {
+          "label": "Late Breaking Work — paper proposals",
+          "type": "Paper",
+          "date": "2027-04-02",
+          "source": "https://2027.hci.international/latebreakingpaper.html",
+          "status": "verified",
+          "note": "Initial 800-word proposal for new work, separate from regular papers. Accepted proposals proceed to camera-ready full papers; the 31 May final submission and registration are not initial deadlines. AoE (UTC−12), no exact cutoff hour published. Verified 16 December 2026 against the dedicated call and https://2027.hci.international/deadlines.html ."
         }
       ],
       "note": "Shared dates for HCII thematic areas/affiliated conferences, including VAMR and EPCE. Initial proposal deadlines only; subsequent accepted full-text/poster preparation dates intentionally excluded."
+    },
+    {
+      "id": "hcii2026",
+      "family_id": "hcii",
+      "year": 2026,
+      "start": "2026-07-26",
+      "end": "2026-07-31",
+      "location": "Montreal, Canada",
+      "region": "Outside Europe",
+      "url": "https://2026.hci.international/",
+      "event_source": "https://2026.hci.international/",
+      "event_status": "verified",
+      "checked": "2026-12-16",
+      "tracks": [
+        {
+          "label": "Regular paper proposals",
+          "type": "Paper",
+          "date": "2025-10-24",
+          "source": "https://2026.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Poster proposals",
+          "type": "Poster / WiP",
+          "date": "2026-01-26",
+          "source": "https://2026.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Late Breaking Work — paper proposals",
+          "type": "Paper",
+          "date": "2026-03-30",
+          "source": "https://2026.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Initial contribution deadline. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Late Breaking Work — poster proposals",
+          "type": "Poster / WiP",
+          "date": "2026-03-30",
+          "source": "https://2026.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Initial contribution deadline. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Student design competition",
+          "type": "Student competition",
+          "date": "2026-03-27",
+          "source": "https://2026.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Course proposals",
+          "type": "Tutorial",
+          "date": "2025-10-24",
+          "source": "https://2026.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        }
+      ],
+      "note": "Official event and initial submission schedules verified 16 December 2026. Later final submissions and registrations are excluded."
+    },
+    {
+      "id": "hcii2025",
+      "family_id": "hcii",
+      "year": 2025,
+      "start": "2025-06-22",
+      "end": "2025-06-27",
+      "location": "Gothenburg, Sweden",
+      "region": "Europe",
+      "url": "https://2025.hci.international/",
+      "event_source": "https://2025.hci.international/",
+      "event_status": "verified",
+      "checked": "2026-12-16",
+      "tracks": [
+        {
+          "label": "Regular paper proposals",
+          "type": "Paper",
+          "date": "2024-10-18",
+          "source": "https://2025.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Poster proposals",
+          "type": "Poster / WiP",
+          "date": "2025-01-17",
+          "source": "https://2025.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Late Breaking Work — paper proposals",
+          "type": "Paper",
+          "date": "2025-03-28",
+          "source": "https://2025.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Initial contribution deadline. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Late Breaking Work — poster proposals",
+          "type": "Poster / WiP",
+          "date": "2025-03-28",
+          "source": "https://2025.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Initial contribution deadline. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Student design competition",
+          "type": "Student competition",
+          "date": "2025-03-21",
+          "source": "https://2025.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Course proposals",
+          "type": "Tutorial",
+          "date": "2024-10-18",
+          "source": "https://2025.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Initial contribution deadline. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        },
+        {
+          "label": "Workshop organizer proposals",
+          "type": "Workshop",
+          "date": "2024-11-18",
+          "source": "https://2025.hci.international/submissions.html",
+          "status": "verified",
+          "note": "Extended initial proposal deadline as marked in the official timetable. AoE (UTC−12); date only, with no exact cutoff hour verified."
+        }
+      ],
+      "note": "Official event and initial submission schedules verified 16 December 2026. Later final submissions and registrations are excluded."
     },
     {
       "id": "hhai2027",
