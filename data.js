@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "families": [
     {
       "id": "vr",
@@ -324,6 +324,14 @@ window.CONFERENCE_DATA = {
       },
       "history": [
         {
+          "year": 2027,
+          "event_months": [
+            10
+          ],
+          "submission_months": [],
+          "source": "https://sigchi.org/events/sui-2027/"
+        },
+        {
           "year": 2026,
           "event_months": [
             10
@@ -365,23 +373,25 @@ window.CONFERENCE_DATA = {
         }
       ],
       "forecast": {
-        "year": 2027,
+        "year": 2028,
         "event": {
-          "start": "2027-09-01",
-          "end": "2027-12-31",
+          "start": "2028-09-01",
+          "end": "2028-12-31",
           "precision": "month"
         },
         "submission": {
-          "start": "2027-04-01",
-          "end": "2027-07-31",
+          "start": "2028-04-01",
+          "end": "2028-07-31",
           "precision": "month"
         },
         "status": "estimated",
         "confidence": "Moderate",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Observed editions 2026, 2025, 2024. Conference month envelope widened by one month; paper deadlines use their observed year offset relative to the event, widened by one month. Planning windows, not announced dates; schedule shifts can recur.",
+        "basis": "Annual series. The three latest verified editions (2025–2027) took place or are scheduled in October–November; event months widened by one month. Main-paper deadlines in the three latest editions with verified paper observations (2024–2026) fell in May–June of the event year. Widened by one month, with no year offset. Poster and demo dates are excluded from the paper window. No 2028 event or call is announced in these sources.",
         "sources": [
+          "https://sigchi.org/events/sui-2027/",
+          "https://sui.acm.org/2027/",
           "https://sigchi.org/events/sui-2026/",
           "https://sui.acm.org/2025/",
           "https://sui.acm.org/2024/index",
@@ -6332,15 +6342,31 @@ window.CONFERENCE_DATA = {
       "location": "Trier, Germany",
       "region": "Europe",
       "url": "https://sui.acm.org/2024/index",
-      "checked": "2026-10-13",
+      "checked": "2026-12-17",
       "tracks": [
         {
           "label": "Papers (extended)",
           "type": "Paper",
           "source": "https://sui.acm.org/2024/papers",
           "status": "verified",
-          "note": "",
+          "note": "Extended from 10 June to 20 June 2024, 23:59 AoE (UTC−12), as marked in the official call, verified 17 December 2026.",
           "deadline": "2024-06-20T23:59:00-12:00"
+        },
+        {
+          "label": "Posters (extended)",
+          "type": "Poster / WiP",
+          "deadline": "2024-08-06T23:59:00-12:00",
+          "source": "https://sui.acm.org/2024/posters",
+          "status": "verified",
+          "note": "Extended from 2 August to 6 August 2024, 23:59 AoE. Confirmed by the official call and https://sui.acm.org/2024/ on 17 December 2026."
+        },
+        {
+          "label": "Demos (extended)",
+          "type": "Demo",
+          "deadline": "2024-08-08T23:59:00-12:00",
+          "source": "https://sui.acm.org/2024/demos",
+          "status": "verified",
+          "note": "Extended from 2 August to 8 August 2024, 23:59 AoE. Confirmed by the official call and https://sui.acm.org/2024/ on 17 December 2026."
         }
       ],
       "event_status": "verified",
@@ -6355,7 +6381,7 @@ window.CONFERENCE_DATA = {
       "location": "Montréal, Canada",
       "region": "Outside Europe",
       "url": "https://sui.acm.org/2025/",
-      "checked": "2026-10-13",
+      "checked": "2026-12-17",
       "tracks": [
         {
           "label": "Papers",
@@ -6364,6 +6390,14 @@ window.CONFERENCE_DATA = {
           "status": "verified",
           "note": "",
           "deadline": "2025-06-20T23:59:00-12:00"
+        },
+        {
+          "label": "Demos — initial submission",
+          "type": "Demo",
+          "deadline": "2025-08-14T23:59:00-12:00",
+          "source": "https://sui.acm.org/2025/demos/index.html",
+          "status": "verified",
+          "note": "Initial demonstration submission, 23:59 AoE (UTC−12), verified 17 December 2026 against the archived official call."
         }
       ],
       "event_status": "verified",
@@ -6991,6 +7025,40 @@ window.CONFERENCE_DATA = {
       ],
       "event_status": "verified",
       "event_source": "https://sigchi.org/events/sui-2026/"
+    },
+    {
+      "id": "sui2027",
+      "family_id": "sui",
+      "year": 2027,
+      "start": "2027-10-07",
+      "end": "2027-10-08",
+      "location": "Paris, France",
+      "region": "France",
+      "url": "https://sui.acm.org/2027/",
+      "event_source": "https://sigchi.org/events/sui-2027/",
+      "checked": "2026-12-17",
+      "event_status": "verified",
+      "tracks": [],
+      "note": "Dates and city announced by ACM SIGCHI and the official edition landing page. No 2027 contribution cutoff verified. The former September–December estimated event window is superseded by the announced dates.",
+      "estimated_submission": {
+        "start": "2027-04-01",
+        "end": "2027-07-31",
+        "precision": "month",
+        "status": "estimated",
+        "type": "Paper",
+        "confidence": "Moderate",
+        "basis": "Main-paper deadlines in the three latest editions with verified paper observations (2024–2026) fell in May–June of the event year. Widened by one month, with no year offset. Poster and demo dates are excluded from the paper window. No initial 2027 deadline has been announced in the consulted sources.",
+        "sources": [
+          "https://sigchi.org/events/sui-2027/",
+          "https://sui.acm.org/2027/",
+          "https://sigchi.org/events/sui-2026/",
+          "https://sui.acm.org/2025/",
+          "https://sui.acm.org/2024/index",
+          "https://sui.acm.org/2026/call-for-papers/",
+          "https://sui.acm.org/2025/call-for-participation/index.html",
+          "https://sui.acm.org/2024/papers"
+        ]
+      }
     },
     {
       "id": "ahs2019",
