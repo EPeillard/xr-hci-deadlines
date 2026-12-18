@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "families": [
     {
       "id": "vr",
@@ -8472,8 +8472,8 @@
           "label": "Doctoral Consortium",
           "type": "Doctoral",
           "date": "2027-02-19",
-          "source": "https://dis.acm.org/2027/contributing/",
-          "note": "Organizer labels contribution dates provisional: https://dis.acm.org/2027/contributing/ . AoE date; exact cutoff time is not stated.",
+          "source": "https://dis.acm.org/2027/dis-doctoral-consortium/",
+          "note": "Organizer labels contribution dates provisional: https://dis.acm.org/2027/contributing/ . AoE date; exact cutoff time is not stated. Dedicated call verified 18 December 2026; the dates still match the provisional overview.",
           "status": "tentative"
         },
         {
@@ -8947,38 +8947,38 @@
       "url": "https://ahfe.org/",
       "event_source": "https://ahfe.org/",
       "event_status": "verified",
-      "checked": "2026-12-05",
+      "checked": "2026-12-18",
       "tracks": [
         {
           "label": "Paper presentations — initial abstracts",
           "type": "Paper",
-          "date": "2026-12-18",
+          "date": "2026-12-31",
           "source": "https://ahfe.org/submissions.html",
-          "note": "500-word abstract for paper presentation; full proceedings paper is optional. No cutoff time/timezone verified. Extended from 4 December 2026 to 18 December 2026 on the official submission page, verified 5 December 2026.",
+          "note": "500-word abstract for paper presentation; full proceedings paper is optional. No cutoff time/timezone verified. Extended again: previous published dates were 4 December and then 18 December 2026. Verified 18 December 2026.",
           "status": "verified"
         },
         {
           "label": "Posters / demonstrations — abstracts",
           "type": "Poster / WiP",
-          "date": "2026-12-28",
+          "date": "2027-01-22",
           "source": "https://ahfe.org/submissions.html",
-          "note": "300-word abstract; includes demonstrations. No cutoff time/timezone verified.",
+          "note": "300-word abstract; includes demonstrations. No cutoff time/timezone verified. Extended from 28 December 2026. Verified 18 December 2026.",
           "status": "verified"
         },
         {
           "label": "Special interest groups — abstracts",
           "type": "Contribution / application",
-          "date": "2026-12-28",
+          "date": "2027-01-22",
           "source": "https://ahfe.org/submissions.html",
-          "note": "500-word abstract. No cutoff time/timezone verified.",
+          "note": "500-word abstract. No cutoff time/timezone verified. Extended from 28 December 2026. Verified 18 December 2026.",
           "status": "verified"
         },
         {
           "label": "Tutorial proposals",
           "type": "Tutorial",
-          "date": "2026-12-18",
+          "date": "2027-01-10",
           "source": "https://ahfe.org/submissions.html",
-          "note": "300-word proposal with audience, objectives and presenter biography. No cutoff time/timezone verified. Extended from 4 December 2026 to 18 December 2026 on the official submission page, verified 5 December 2026.",
+          "note": "300-word proposal with audience, objectives and presenter biography. No cutoff time/timezone verified. Extended again: previous published dates were 4 December and then 18 December 2026. Verified 18 December 2026.",
           "status": "verified"
         }
       ],
