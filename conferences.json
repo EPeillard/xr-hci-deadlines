@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "families": [
     {
       "id": "vr",
@@ -775,29 +775,40 @@
           ],
           "submission_months": [],
           "source": "https://tei.acm.org/2024/"
+        },
+        {
+          "year": 2028,
+          "event_months": [
+            2
+          ],
+          "submission_months": [],
+          "source": "https://sigchi.org/events/tei-2028/"
         }
       ],
       "forecast": {
-        "year": 2028,
+        "year": 2029,
         "event": {
-          "start": "2028-01-01",
-          "end": "2028-04-30",
+          "start": "2028-12-01",
+          "end": "2029-04-30",
           "precision": "month"
         },
         "submission": {
-          "start": "2027-07-01",
-          "end": "2027-09-30",
+          "start": "2028-07-01",
+          "end": "2028-09-30",
           "precision": "month"
         },
         "status": "estimated",
-        "confidence": "Moderate",
+        "confidence": "Low",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Observed editions 2027, 2025, 2024. Conference month envelope widened by one month; paper deadlines use their observed year offset relative to the event, widened by one month. Planning windows, not announced dates; schedule shifts can recur.",
+        "basis": "Annual recurrence is assumed, not announced for 2029. The three latest announced event editions (2028, 2027, 2026) span January–March; the expanded envelope starts in December of the previous year. The verified 2027 and 2026 main-paper deadlines fell in August of the preceding year. The two-observation envelope is widened by one month; a future call may differ. Broad planning windows only.",
         "sources": [
+          "https://sigchi.org/events/tei-2028/",
           "https://tei.acm.org/2027/",
+          "https://tei.acm.org/2026/participate/papers/",
           "https://tei.acm.org/2025/participate/papers",
-          "https://tei.acm.org/2024/"
+          "https://tei.acm.org/2024/",
+          "https://tei.acm.org/2026/"
         ]
       },
       "logo": {
@@ -2134,31 +2145,40 @@
           ],
           "submission_months": [],
           "source": "https://dis.acm.org/2027/"
+        },
+        {
+          "year": 2028,
+          "event_months": [
+            6
+          ],
+          "submission_months": [],
+          "source": "https://sigchi.org/events/dis-2028/"
         }
       ],
       "forecast": {
-        "year": 2028,
+        "year": 2029,
         "event": {
-          "start": "2028-05-01",
-          "end": "2028-08-31",
+          "start": "2029-05-01",
+          "end": "2029-08-31",
           "precision": "month"
         },
         "submission": {
-          "start": "2027-12-01",
-          "end": "2028-02-29",
+          "start": "2028-12-01",
+          "end": "2029-02-28",
           "precision": "month"
         },
         "status": "estimated",
         "confidence": "Moderate",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Latest three announced/observed event editions (2027, 2026, 2025) span June–July; month envelope widened by one month. Verified 2026 and 2025 main-paper calls were in January of the event year, yielding a December–February planning range. Provisional 2027 submission dates are not treated as verified historical call observations. Annual cadence; no 2028 edition or deadline is announced.",
+        "basis": "Annual recurrence is assumed, not announced for 2029. The three latest announced event editions (2028, 2027, 2026) span June–July; the envelope is widened by one month. Verified 2026 and 2025 main-paper deadlines fell in January of the event year. The envelope is widened by one month. Provisional 2027 paper deadlines are not treated as verified observations. Broad planning windows only.",
         "sources": [
+          "https://sigchi.org/events/dis-2028/",
+          "https://dis.acm.org/2026/papers/",
+          "https://dis.acm.org/2025/call-for-papers/",
           "https://dis.acm.org/2027/",
           "https://dis.acm.org/2026/",
-          "https://dis.acm.org/2026/papers/",
-          "https://dis.acm.org/2025/",
-          "https://dis.acm.org/2025/call-for-papers/"
+          "https://dis.acm.org/2025/"
         ]
       },
       "logo": {
@@ -2658,32 +2678,54 @@
             9
           ],
           "source": "https://humanrobotinteraction.org/2024/schedule/index.html"
+        },
+        {
+          "year": 2028,
+          "event_months": [
+            3
+          ],
+          "submission_months": [],
+          "source": "https://sigchi.org/events/hri-2028/"
+        },
+        {
+          "year": 2026,
+          "event_months": [
+            3
+          ],
+          "submission_months": [
+            9
+          ],
+          "source": "https://humanrobotinteraction.org/2026/full-papers/"
         }
       ],
       "forecast": {
-        "year": 2028,
+        "year": 2029,
         "event": {
-          "start": "2028-02-01",
-          "end": "2028-04-30",
+          "start": "2029-02-01",
+          "end": "2029-04-30",
           "precision": "month"
         },
         "submission": {
-          "start": "2027-08-01",
-          "end": "2027-11-30",
+          "start": "2028-08-01",
+          "end": "2028-11-30",
           "precision": "month"
         },
         "status": "estimated",
         "confidence": "Moderate",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Observed editions 2027, 2025, 2024. Conference month envelope widened by one month; paper deadlines use their observed year offset relative to the event, widened by one month. Planning windows, not announced dates; schedule shifts can recur.",
+        "basis": "Annual recurrence is assumed, not announced for 2029. The three latest announced event editions (2028, 2027, 2026) are in March; the envelope is widened by one month. Verified main-paper deadlines for 2027, 2026 and 2025 span September–October of the previous year. The envelope is widened by one month; separate short contribution deadlines are not pooled. Broad planning windows only.",
         "sources": [
+          "https://sigchi.org/events/hri-2028/",
+          "https://humanrobotinteraction.org/2027/full-papers/",
+          "https://humanrobotinteraction.org/2026/full-papers/",
+          "https://humanrobotinteraction.org/2025/full-papers/",
           "https://humanrobotinteraction.org/2027/",
           "https://humanrobotinteraction.org/2025/registration/index.html",
           "https://humanrobotinteraction.org/2024/schedule/index.html",
           "https://humanrobotinteraction.org/2027/submissions/",
-          "https://humanrobotinteraction.org/2025/full-papers/",
-          "https://humanrobotinteraction.org/2024/fullpaper/index.html"
+          "https://humanrobotinteraction.org/2024/fullpaper/index.html",
+          "https://humanrobotinteraction.org/2026/"
         ]
       },
       "logo": {
@@ -6847,6 +6889,14 @@
           "status": "verified",
           "note": "",
           "deadline": "2024-10-01T23:59:00-12:00"
+        },
+        {
+          "label": "Mandatory abstract — full papers",
+          "type": "Abstract",
+          "deadline": "2024-09-24T23:59:00-12:00",
+          "source": "https://humanrobotinteraction.org/2025/full-papers/",
+          "status": "verified",
+          "note": "Organizer specifies 23:59 AoE (UTC−12). Verified 19 December 2026."
         }
       ],
       "event_status": "verified",
@@ -10817,6 +10867,230 @@
         }
       ],
       "note": "Official edition archive records 5–8 November 2023 in Pittsburgh; this inclusive event span includes workshops and tutorials on 5 November, whereas the series overview lists 6–8 November. February and July are separate initial paper rounds accepting new work. The Doctoral Symposium deadline is not recorded: its call body says 15 August 2023 but its Important Dates timeline says 25 August 2023, with no explicit extension explanation (https://iss2023.acm.org/track/iss-2023-doctoral-symposium). This unresolved discrepancy was checked 6 December 2026. Other initial tracks are preserved at date-only AoE precision. The older 2023 observation does not alter the forecast based on the latest three announced editions (2027, 2026 and 2024)."
+    },
+    {
+      "id": "tei2028",
+      "family_id": "tei",
+      "year": 2028,
+      "start": "2028-02-13",
+      "end": "2028-02-16",
+      "location": "Eindhoven University of Technology, Eindhoven, Netherlands",
+      "region": "Europe",
+      "url": "https://sigchi.org/events/tei-2028/",
+      "event_source": "https://sigchi.org/events/tei-2028/",
+      "event_status": "verified",
+      "checked": "2026-12-19",
+      "tracks": [],
+      "note": "ACM SIGCHI announces exact dates and venue, superseding the estimated event window 2028-01-01 to 2028-04-30. No dated 2028 call was verified; the submission window remains explicitly estimated.",
+      "estimated_submission": {
+        "start": "2027-07-01",
+        "end": "2027-09-30",
+        "precision": "month",
+        "status": "estimated",
+        "type": "Paper",
+        "confidence": "Low",
+        "basis": "The verified 2027 and 2026 main-paper deadlines fell in August of the preceding year. The two-observation envelope is widened by one month; a future call may differ. This is not an announced deadline.",
+        "sources": [
+          "https://sigchi.org/events/tei-2028/",
+          "https://tei.acm.org/2027/",
+          "https://tei.acm.org/2026/participate/papers/"
+        ]
+      }
+    },
+    {
+      "id": "hri2028",
+      "family_id": "hri",
+      "year": 2028,
+      "start": "2028-03-13",
+      "end": "2028-03-17",
+      "location": "Grand Mercure Sapporo Odori Park, Sapporo, Japan",
+      "region": "Outside Europe",
+      "url": "https://sigchi.org/events/hri-2028/",
+      "event_source": "https://sigchi.org/events/hri-2028/",
+      "event_status": "verified",
+      "checked": "2026-12-19",
+      "tracks": [],
+      "note": "ACM SIGCHI announces exact dates and venue, superseding the estimated event window 2028-02-01 to 2028-04-30. No dated 2028 call was verified; the submission window remains explicitly estimated.",
+      "estimated_submission": {
+        "start": "2027-08-01",
+        "end": "2027-11-30",
+        "precision": "month",
+        "status": "estimated",
+        "type": "Paper",
+        "confidence": "Moderate",
+        "basis": "Verified main-paper deadlines for 2027, 2026 and 2025 span September–October of the previous year. The envelope is widened by one month; separate short contribution deadlines are not pooled. This is not an announced deadline.",
+        "sources": [
+          "https://sigchi.org/events/hri-2028/",
+          "https://humanrobotinteraction.org/2027/full-papers/",
+          "https://humanrobotinteraction.org/2026/full-papers/",
+          "https://humanrobotinteraction.org/2025/full-papers/"
+        ]
+      }
+    },
+    {
+      "id": "dis2028",
+      "family_id": "dis",
+      "year": 2028,
+      "start": "2028-06-03",
+      "end": "2028-06-08",
+      "location": "Banff Centre, Banff, Canada",
+      "region": "Outside Europe",
+      "url": "https://sigchi.org/events/dis-2028/",
+      "event_source": "https://sigchi.org/events/dis-2028/",
+      "event_status": "verified",
+      "checked": "2026-12-19",
+      "tracks": [],
+      "note": "ACM SIGCHI announces exact dates and venue, superseding the estimated event window 2028-05-01 to 2028-08-31. No dated 2028 call was verified; the submission window remains explicitly estimated.",
+      "estimated_submission": {
+        "start": "2027-12-01",
+        "end": "2028-02-29",
+        "precision": "month",
+        "status": "estimated",
+        "type": "Paper",
+        "confidence": "Moderate",
+        "basis": "Verified 2026 and 2025 main-paper deadlines fell in January of the event year. The envelope is widened by one month. Provisional 2027 paper deadlines are not treated as verified observations. This is not an announced deadline.",
+        "sources": [
+          "https://sigchi.org/events/dis-2028/",
+          "https://dis.acm.org/2026/papers/",
+          "https://dis.acm.org/2025/call-for-papers/"
+        ]
+      }
+    },
+    {
+      "id": "tei2026",
+      "family_id": "tei",
+      "year": 2026,
+      "start": "2026-03-08",
+      "end": "2026-03-11",
+      "location": "University of Chicago, Chicago, IL, USA",
+      "region": "Outside Europe",
+      "url": "https://tei.acm.org/2026/",
+      "event_source": "https://tei.acm.org/2026/",
+      "event_status": "verified",
+      "checked": "2026-12-19",
+      "tracks": [
+        {
+          "label": "Mandatory abstract — papers",
+          "type": "Abstract",
+          "date": "2025-07-31",
+          "source": "https://tei.acm.org/2026/participate/papers/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Verified 19 December 2026."
+        },
+        {
+          "label": "Full papers",
+          "type": "Paper",
+          "date": "2025-08-07",
+          "source": "https://tei.acm.org/2026/participate/papers/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Verified 19 December 2026."
+        },
+        {
+          "label": "Mandatory abstract — pictorials",
+          "type": "Abstract",
+          "date": "2025-07-31",
+          "source": "https://tei.acm.org/2026/participate/pictorials/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Verified 19 December 2026."
+        },
+        {
+          "label": "Pictorials",
+          "type": "Paper",
+          "date": "2025-08-07",
+          "source": "https://tei.acm.org/2026/participate/pictorials/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Verified 19 December 2026."
+        },
+        {
+          "label": "Art and Performance",
+          "type": "Contribution / application",
+          "date": "2025-10-24",
+          "source": "https://tei.acm.org/2026/participate/art-performance/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Verified 19 December 2026."
+        },
+        {
+          "label": "Work in Progress",
+          "type": "Poster / WiP",
+          "date": "2025-10-27",
+          "source": "https://tei.acm.org/2026/participate/work-in-progress/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Verified 19 December 2026."
+        },
+        {
+          "label": "Graduate Student Consortium",
+          "type": "Doctoral consortium",
+          "date": "2025-10-30",
+          "source": "https://tei.acm.org/2026/participate/graduate-student-consortium/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Verified 19 December 2026."
+        },
+        {
+          "label": "Studio proposals",
+          "type": "Workshop",
+          "date": "2025-11-10",
+          "source": "https://tei.acm.org/2026/participate/studios/",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Extended from 27 October 2025. Verified 19 December 2026."
+        }
+      ],
+      "note": "Organizer homepage and paper call identify March 2026; the pictorials page misprints the event year as 2025, but its submission deadlines are explicitly dated 2025 and match its call text. Supplementary-material, registration and publication-ready deadlines are excluded."
+    },
+    {
+      "id": "hri2026",
+      "family_id": "hri",
+      "year": 2026,
+      "start": "2026-03-16",
+      "end": "2026-03-19",
+      "location": "Edinburgh International Conference Centre, Edinburgh, UK",
+      "region": "Europe",
+      "url": "https://humanrobotinteraction.org/2026/",
+      "event_source": "https://humanrobotinteraction.org/2026/",
+      "event_status": "verified",
+      "checked": "2026-12-19",
+      "tracks": [
+        {
+          "label": "Mandatory abstract — full papers",
+          "type": "Abstract",
+          "deadline": "2025-09-22T23:59:00-12:00",
+          "source": "https://humanrobotinteraction.org/2026/full-papers/",
+          "status": "verified",
+          "note": "Organizer specifies 23:59 AoE (UTC−12). Verified 19 December 2026."
+        },
+        {
+          "label": "Full papers",
+          "type": "Paper",
+          "deadline": "2025-09-30T23:59:00-12:00",
+          "source": "https://humanrobotinteraction.org/2026/full-papers/",
+          "status": "verified",
+          "note": "Organizer specifies 23:59 AoE (UTC−12). Verified 19 December 2026."
+        },
+        {
+          "label": "Short contributions",
+          "type": "Paper",
+          "deadline": "2025-10-07T23:59:00-12:00",
+          "source": "https://humanrobotinteraction.org/2026/short-contributions/",
+          "status": "verified",
+          "note": "Organizer specifies 23:59 AoE (UTC−12). Verified 19 December 2026."
+        },
+        {
+          "label": "Late Breaking Reports",
+          "type": "Poster / WiP",
+          "deadline": "2025-12-08T23:59:00-12:00",
+          "source": "https://humanrobotinteraction.org/2026/late-breaking-reports/",
+          "status": "verified",
+          "note": "Organizer specifies 23:59 AoE (UTC−12). Verified 19 December 2026."
+        },
+        {
+          "label": "Interactivity — videos and demos",
+          "type": "Demo",
+          "deadline": "2025-12-08T23:59:00-12:00",
+          "source": "https://humanrobotinteraction.org/2026/videos-and-demos/",
+          "status": "verified",
+          "note": "Organizer specifies 23:59 AoE (UTC−12). Verified 19 December 2026."
+        }
+      ],
+      "note": "Official event dates and venue also confirmed at https://humanrobotinteraction.org/2026/registration-information/. Initial contribution deadlines only."
     }
   ],
   "journals": [
