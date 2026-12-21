@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "families": [
     {
       "id": "vr",
@@ -1547,16 +1547,20 @@ window.CONFERENCE_DATA = {
             6,
             7
           ],
-          "submission_months": [],
-          "source": "https://link.springer.com/book/10.1007/978-3-031-70058-3"
+          "submission_months": [
+            1
+          ],
+          "source": "https://eurohaptics.org/ehc2024/wp-content/uploads/sites/5/2023/09/Call-for-Paper-EH-2024-1.pdf"
         },
         {
           "year": 2022,
           "event_months": [
             5
           ],
-          "submission_months": [],
-          "source": "https://link.springer.com/book/10.1007/978-3-031-06249-0"
+          "submission_months": [
+            12
+          ],
+          "source": "https://www.eurohaptics2022.org/eurohaptics-2022/presenting/authors-guide"
         }
       ],
       "forecast": {
@@ -1575,13 +1579,15 @@ window.CONFERENCE_DATA = {
         "confidence": "Low",
         "cadence_years": 2,
         "type": "Paper",
-        "basis": "Biennial recurrence retained. The existing verified event observations since 2023 (2024 and 2026) span June–July; their one-month-expanded envelope remains May–August 2028. The May 2022 event remains in history but is excluded from the modern window. The official 2026 organizer archive, reverified 29 November 2026, now confirms the initial paper deadline of 23 January 2026 (extended from 19 January). Its January submission-month observation remains unchanged. Only one recent edition has a verified paper deadline, so the one-month-expanded submission assumption remains December 2027–February 2028 with low confidence, preserving the preceding-year boundary. These are estimated planning ranges, not announced 2028 dates, location or calls. The organizer site was inaccessible during the previous 2 November check; the recovered evidence now supersedes that access limitation.",
+        "basis": "Biennial recurrence retained. Verified 2024 and 2026 events span June–July; the one-month-expanded envelope is May–August 2028. The 2024 and 2026 organizer calls both give January main-paper deadlines in the event year, yielding a December 2027–February 2028 submission window after widening by one month. The May 2022 event and December 2021 paper deadline remain in history but are excluded from the modern forecast. These are estimated planning ranges with low confidence given two recent observations; no 2028 dates, location or calls are inferred.",
         "sources": [
           "https://link.springer.com/conference/eurohaptics",
           "https://link.springer.com/book/10.1007/978-3-031-70058-3",
           "https://link.springer.com/book/10.1007/978-3-032-32230-2",
           "https://eurohaptics.org/ehc2026/",
-          "https://eurohaptics.org/ehc2026/contribute/conference-papers/"
+          "https://eurohaptics.org/ehc2026/contribute/conference-papers/",
+          "https://eurohaptics.org/ehc2024/wp-content/uploads/sites/5/2023/09/Call-for-Paper-EH-2024-1.pdf",
+          "https://eurohaptics.org/ehc2024/agenda-program/"
         ]
       }
     },
@@ -2012,16 +2018,20 @@ window.CONFERENCE_DATA = {
           "event_months": [
             9
           ],
-          "submission_months": [],
-          "source": "https://icat.vrsj.org/"
+          "submission_months": [
+            6
+          ],
+          "source": "https://icat.vrsj.org/2021/call-for-paper.html"
         },
         {
           "year": 2020,
           "event_months": [
             12
           ],
-          "submission_months": [],
-          "source": "https://icat.vrsj.org/"
+          "submission_months": [
+            9
+          ],
+          "source": "https://icat-egve-2020.org/submission/call-for-papers/"
         }
       ],
       "forecast": {
@@ -10581,9 +10591,50 @@ window.CONFERENCE_DATA = {
       "url": "https://link.springer.com/book/10.1007/978-3-031-70058-3",
       "event_source": "https://link.springer.com/book/10.1007/978-3-031-70058-3",
       "event_status": "verified",
-      "checked": "2026-11-02",
-      "tracks": [],
-      "note": "Historical event dates and host city verified in Springer Nature's official proceedings and corroborated by https://link.springer.com/conference/eurohaptics. Contribution deadlines were not available in the consulted publisher records; no submission dates or cutoff times are inferred. The organizer website was inaccessible during this check."
+      "checked": "2026-12-21",
+      "tracks": [
+        {
+          "label": "Full technical papers",
+          "type": "Paper",
+          "date": "2024-01-26",
+          "source": "https://eurohaptics.org/ehc2024/wp-content/uploads/sites/5/2023/09/Call-for-Paper-EH-2024-1.pdf",
+          "status": "verified",
+          "note": "No cutoff hour was verified; date-only precision retained. Verified 21 December 2026."
+        },
+        {
+          "label": "Workshop organizer proposals",
+          "type": "Workshop",
+          "date": "2024-02-23",
+          "source": "https://eurohaptics.org/ehc2024/wp-content/uploads/sites/5/2023/09/Call-for-Paper-EH-2024-1.pdf",
+          "status": "verified",
+          "note": "No cutoff hour was verified; date-only precision retained. Verified 21 December 2026."
+        },
+        {
+          "label": "Work-in-progress papers",
+          "type": "Poster / WiP",
+          "deadline": "2024-04-19T23:59:00-12:00",
+          "source": "https://eurohaptics.org/ehc2024/wip/",
+          "status": "verified",
+          "note": "Extended from 12 April 2024. Official cutoff: 23:59 AoE (UTC−12). Verified 21 December 2026."
+        },
+        {
+          "label": "Hands-on demonstrations",
+          "type": "Demo",
+          "deadline": "2024-04-19T23:59:00-12:00",
+          "source": "https://eurohaptics.org/ehc2024/demos/",
+          "status": "verified",
+          "note": "Extended from 12 April 2024. Official cutoff: 23:59 AoE (UTC−12). Verified 21 December 2026."
+        },
+        {
+          "label": "Art and design proposals",
+          "type": "Contribution / application",
+          "date": "2024-04-19",
+          "source": "https://eurohaptics.org/ehc2024/art-design-track/",
+          "status": "verified",
+          "note": "Extended from 12 April 2024. No cutoff hour was verified; date-only precision retained. Verified 21 December 2026."
+        }
+      ],
+      "note": "The recovered organizer archive confirms five initial contribution deadlines. The technical-papers page's 20 April deadline concerns camera-ready papers and is excluded. Program confirms workshops on 30 June and main conference on 1–3 July: https://eurohaptics.org/ehc2024/agenda-program/."
     },
     {
       "id": "eurohaptics2022",
@@ -10596,9 +10647,42 @@ window.CONFERENCE_DATA = {
       "url": "https://link.springer.com/book/10.1007/978-3-031-06249-0",
       "event_source": "https://link.springer.com/book/10.1007/978-3-031-06249-0",
       "event_status": "verified",
-      "checked": "2026-11-02",
-      "tracks": [],
-      "note": "Historical event dates and host city verified in Springer Nature's official proceedings and corroborated by https://link.springer.com/conference/eurohaptics. Contribution deadlines were not available in the consulted publisher records; no submission dates or cutoff times are inferred. The organizer website was inaccessible during this check."
+      "checked": "2026-12-21",
+      "tracks": [
+        {
+          "label": "Full technical papers",
+          "type": "Paper",
+          "deadline": "2021-12-12T23:59:00+01:00",
+          "source": "https://www.eurohaptics2022.org/eurohaptics-2022/presenting/authors-guide",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 CET (UTC+1). Verified 21 December 2026."
+        },
+        {
+          "label": "Work-in-progress papers",
+          "type": "Poster / WiP",
+          "deadline": "2022-03-05T23:59:00+01:00",
+          "source": "https://www.eurohaptics2022.org/eurohaptics-2022/presenting/work-in-progress",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 CET (UTC+1). Verified 21 December 2026."
+        },
+        {
+          "label": "Hands-on demonstrations",
+          "type": "Demo",
+          "date": "2022-03-05",
+          "source": "https://www.eurohaptics2022.org/eurohaptics-2022/presenting",
+          "status": "verified",
+          "note": "Organizer's submission summary lists 5 March as the latest date; earlier direct submissions to the chairs were accepted. No cutoff hour was verified; date-only precision retained. Verified 21 December 2026."
+        },
+        {
+          "label": "Workshop and tutorial organizer proposals",
+          "type": "Workshop",
+          "date": "2022-03-05",
+          "source": "https://www.eurohaptics2022.org/eurohaptics-2022/presenting",
+          "status": "verified",
+          "note": "Organizer's submission summary lists 5 March as the latest date; earlier direct submissions to the chairs were accepted. No cutoff hour was verified; date-only precision retained. Verified 21 December 2026."
+        }
+      ],
+      "note": "The recovered organizer archive confirms initial contribution deadlines, including December 2021 for the May 2022 edition. The full-paper camera-ready date is excluded."
     },
     {
       "id": "uist2027",
@@ -10733,10 +10817,27 @@ window.CONFERENCE_DATA = {
       "region": "Europe",
       "url": "https://icat.vrsj.org/",
       "event_source": "https://icat.vrsj.org/",
-      "checked": "2026-11-13",
+      "checked": "2026-12-21",
       "event_status": "verified",
-      "tracks": [],
-      "note": "Official VRSJ archive records a virtual edition with Sankt Augustin as the host city, not a physical destination. Initial submission deadlines were not verified. This pre-2023 observation is excluded from modern forecast windows."
+      "tracks": [
+        {
+          "label": "Full and short papers",
+          "type": "Paper",
+          "date": "2021-06-07",
+          "source": "https://icat.vrsj.org/2021/call-for-paper.html",
+          "status": "verified",
+          "note": "Extended from 17 May 2021. No cutoff hour was verified; date-only precision retained. Verified 21 December 2026."
+        },
+        {
+          "label": "Posters and demonstrations",
+          "type": "Poster / WiP",
+          "date": "2021-07-30",
+          "source": "https://icat.vrsj.org/2021/call-for-paper.html",
+          "status": "verified",
+          "note": "The organizer lists one shared poster/demo submission deadline. No cutoff hour was verified; date-only precision retained. Verified 21 December 2026."
+        }
+      ],
+      "note": "VRSJ records a virtual edition with Sankt Augustin as the host city, not a physical destination. The recovered official call confirms the extended paper date and a separate joint poster/demo deadline. This pre-2023 observation is excluded from modern forecast windows."
     },
     {
       "id": "icategve2020",
@@ -10748,10 +10849,35 @@ window.CONFERENCE_DATA = {
       "region": "Outside Europe",
       "url": "https://icat.vrsj.org/",
       "event_source": "https://icat.vrsj.org/",
-      "checked": "2026-11-13",
+      "checked": "2026-12-21",
       "event_status": "verified",
-      "tracks": [],
-      "note": "Official VRSJ archive records a virtual edition with Orlando as the host city, not a physical destination. Initial submission deadlines were not verified. This pre-2023 observation is excluded from modern forecast windows."
+      "tracks": [
+        {
+          "label": "Full and short papers",
+          "type": "Paper",
+          "deadline": "2020-09-10T23:59:00-12:00",
+          "source": "https://icat-egve-2020.org/submission/call-for-papers/",
+          "status": "verified",
+          "note": "The organizer announces an extension to 10 September; the original date was not verified. Official cutoff: 23:59 AoE (UTC−12). Verified 21 December 2026."
+        },
+        {
+          "label": "Posters",
+          "type": "Poster / WiP",
+          "deadline": "2020-10-19T23:59:00-12:00",
+          "source": "https://icat-egve-2020.org/submission/call-for-posters/",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 21 December 2026."
+        },
+        {
+          "label": "Demonstrations",
+          "type": "Demo",
+          "deadline": "2020-10-26T23:59:00-12:00",
+          "source": "https://icat-egve-2020.org/submission/call-for-demos/",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 21 December 2026."
+        }
+      ],
+      "note": "VRSJ records a virtual edition with Orlando as the host city, not a physical destination. The recovered official site confirms three initial calls. This pre-2023 observation is excluded from modern forecast windows."
     },
     {
       "id": "sap2023",
