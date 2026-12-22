@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "families": [
     {
       "id": "vr",
@@ -2480,6 +2480,16 @@
             1
           ],
           "source": "https://mobilehci.acm.org/2026/submit/papers.html"
+        },
+        {
+          "year": 2025,
+          "event_months": [
+            9
+          ],
+          "submission_months": [
+            2
+          ],
+          "source": "https://mobilehci.acm.org/2025/callforpapers.php"
         }
       ],
       "forecast": {
@@ -2490,20 +2500,22 @@
           "precision": "month"
         },
         "submission": {
-          "start": "2028-01-01",
+          "start": "2027-12-01",
           "end": "2028-03-31",
           "precision": "month"
         },
         "status": "estimated",
-        "confidence": "Low",
+        "confidence": "Moderate",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Two verified annual editions: 2026 spans August–September and 2027 takes place in September; event month envelope widened by one month. Main-paper deadlines were January 2026 and February 2027 of the event year. Their envelope is widened by one month and clipped to January at the year boundary. Sparse observations, not an announced 2028 edition or guaranteed cutoff.",
+        "basis": "Annual recurrence assumed. Latest three verified editions (2027, 2026, 2025) span August–September; the event envelope widened by one month is July–October 2028. Full-paper submissions were in February 2027, January 2026 and February 2025 of the event year. Expanding the January–February envelope by one month yields December 2027–March 2028; the prior January–March 2028 estimate incorrectly clipped the lower bound at the year boundary. Broad estimated planning ranges only, not announced 2028 dates, location or calls.",
         "sources": [
           "https://mobilehci.acm.org/2027/",
           "https://mobilehci.acm.org/2027/submission/",
           "https://mobilehci.acm.org/2026/",
-          "https://mobilehci.acm.org/2026/submit/papers.html"
+          "https://mobilehci.acm.org/2026/submit/papers.html",
+          "https://mobilehci.acm.org/2025/",
+          "https://mobilehci.acm.org/2025/callforpapers.php"
         ]
       },
       "logo": {
@@ -8851,7 +8863,7 @@
       "region": "Europe",
       "url": "https://mobilehci.acm.org/2026/",
       "event_source": "https://mobilehci.acm.org/2026/",
-      "checked": "2026-10-20",
+      "checked": "2026-12-22",
       "tracks": [
         {
           "label": "Papers — submission",
@@ -8860,10 +8872,58 @@
           "source": "https://mobilehci.acm.org/2026/submit/papers.html",
           "note": "",
           "status": "verified"
+        },
+        {
+          "label": "Workshop organizer proposals",
+          "type": "Workshop",
+          "deadline": "2026-03-26T23:59:00-12:00",
+          "source": "https://mobilehci.acm.org/2026/submit/workshops.html",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 22 December 2026."
+        },
+        {
+          "label": "Demos and interactivity",
+          "type": "Demo",
+          "deadline": "2026-06-18T23:59:00-12:00",
+          "source": "https://mobilehci.acm.org/2026/submit/demos-interactivity.html",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 22 December 2026."
+        },
+        {
+          "label": "Late-breaking work / posters",
+          "type": "Poster / WiP",
+          "deadline": "2026-06-18T23:59:00-12:00",
+          "source": "https://mobilehci.acm.org/2026/submit/lbw-posters.html",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 22 December 2026."
+        },
+        {
+          "label": "Panel proposals",
+          "type": "Panel",
+          "deadline": "2026-06-18T23:59:00-12:00",
+          "source": "https://mobilehci.acm.org/2026/submit/panels.html",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 22 December 2026."
+        },
+        {
+          "label": "Tutorial proposals",
+          "type": "Tutorial",
+          "deadline": "2026-06-18T23:59:00-12:00",
+          "source": "https://mobilehci.acm.org/2026/submit/tutorials.html",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 22 December 2026."
+        },
+        {
+          "label": "Doctoral Consortium",
+          "type": "Doctoral consortium",
+          "deadline": "2026-07-06T23:59:00-12:00",
+          "source": "https://mobilehci.acm.org/2026/submit/doctoral-consortium.html",
+          "status": "verified",
+          "note": "Official cutoff: 23:59 AoE (UTC−12). Verified 22 December 2026."
         }
       ],
       "event_status": "verified",
-      "note": "Historical edition. Paper submission and production milestones from the archived official CFP; this is not an exhaustive record of adjunct calls."
+      "note": "Historical edition. The recovered official archive now documents six adjunct initial calls in addition to the existing full-paper deadline. Each 2026 call explicitly specifies 23:59 AoE (UTC−12). Revised submissions, final materials, registration and student-volunteer applications are excluded."
     },
     {
       "id": "cscw2027",
@@ -11417,6 +11477,94 @@
         }
       ],
       "note": "Official event call and detailed program agree on the scientific sessions on 19–20 September; the separate 18 September welcome is not counted. Venue confirmed in the organizer's attendee information."
+    },
+    {
+      "id": "mobilehci2025",
+      "family_id": "mobilehci",
+      "year": 2025,
+      "start": "2025-09-22",
+      "end": "2025-09-25",
+      "location": "Sharm El-Sheikh, Egypt",
+      "region": "Outside Europe",
+      "url": "https://mobilehci.acm.org/2025/",
+      "event_source": "https://mobilehci.acm.org/2025/",
+      "event_status": "verified",
+      "checked": "2026-12-22",
+      "tracks": [
+        {
+          "label": "Paper abstract",
+          "type": "Abstract",
+          "date": "2025-01-30",
+          "source": "https://mobilehci.acm.org/2025/callforpapers.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Verified 22 December 2026."
+        },
+        {
+          "label": "Full papers",
+          "type": "Paper",
+          "date": "2025-02-06",
+          "source": "https://mobilehci.acm.org/2025/callforpapers.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Verified 22 December 2026."
+        },
+        {
+          "label": "Workshop organizer proposals",
+          "type": "Workshop",
+          "date": "2025-03-22",
+          "source": "https://mobilehci.acm.org/2025/callforworkshops.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Extended from 15 March 2025. Verified 22 December 2026."
+        },
+        {
+          "label": "Late-breaking work / posters",
+          "type": "Poster / WiP",
+          "date": "2025-06-12",
+          "source": "https://mobilehci.acm.org/2025/callforlatebreaking.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Verified 22 December 2026."
+        },
+        {
+          "label": "Tutorial proposals",
+          "type": "Tutorial",
+          "date": "2025-06-12",
+          "source": "https://mobilehci.acm.org/2025/callfortutorials.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Verified 22 December 2026."
+        },
+        {
+          "label": "Panel proposals",
+          "type": "Panel",
+          "date": "2025-06-12",
+          "source": "https://mobilehci.acm.org/2025/callforpanels.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Verified 22 December 2026."
+        },
+        {
+          "label": "Demos",
+          "type": "Demo",
+          "date": "2025-06-19",
+          "source": "https://mobilehci.acm.org/2025/callfordemos.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Extended from 12 June 2025. Verified 22 December 2026."
+        },
+        {
+          "label": "Doctoral Consortium",
+          "type": "Doctoral consortium",
+          "date": "2025-06-19",
+          "source": "https://mobilehci.acm.org/2025/callfordoctoralconsortium.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Extended from 12 June 2025. Verified 22 December 2026."
+        },
+        {
+          "label": "Industrial perspectives",
+          "type": "Contribution / application",
+          "date": "2025-06-26",
+          "source": "https://mobilehci.acm.org/2025/callforindustrialperspectives.php",
+          "status": "verified",
+          "note": "Organizer specifies AoE (UTC−12); no numeric cutoff hour was verified. Date-only precision retained. Extended from 12 June 2025. Verified 22 December 2026."
+        }
+      ],
+      "note": "The official organizer archive confirms 22–25 September 2025 in Sharm El-Sheikh. Initial calls and explicitly documented extensions are recorded separately. Revised submissions, camera-ready material, author registration and student volunteers are excluded."
     }
   ],
   "journals": [
