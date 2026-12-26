@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "families": [
     {
       "id": "vr",
@@ -1476,6 +1476,17 @@ window.CONFERENCE_DATA = {
             6
           ],
           "source": "https://www.euroxr.org/previous-edition-conference2024"
+        },
+        {
+          "year": 2023,
+          "event_months": [
+            11,
+            12
+          ],
+          "submission_months": [
+            5
+          ],
+          "source": "https://www.euroxr.org/previous-edition-conference2023"
         }
       ],
       "forecast": {
@@ -11565,6 +11576,38 @@ window.CONFERENCE_DATA = {
         }
       ],
       "note": "The official organizer archive confirms 22–25 September 2025 in Sharm El-Sheikh. Initial calls and explicitly documented extensions are recorded separately. Revised submissions, camera-ready material, author registration and student volunteers are excluded."
+    },
+    {
+      "id": "euroxr2023",
+      "family_id": "euroxr",
+      "year": 2023,
+      "start": "2023-11-29",
+      "end": "2023-12-01",
+      "location": "De Doelen, Rotterdam, Netherlands",
+      "region": "Europe",
+      "url": "https://www.euroxr.org/previous-edition-conference2023",
+      "event_source": "https://www.euroxr.org/previous-edition-conference2023",
+      "event_status": "verified",
+      "checked": "2026-12-26",
+      "tracks": [
+        {
+          "label": "Scientific papers — long, medium and short",
+          "type": "Paper",
+          "deadline": "2023-05-15T23:59:59-12:00",
+          "source": "https://www.euroxr.org/previous-edition-conference2023",
+          "status": "verified",
+          "note": "Extended from 24 April to 15 May 2023. Official cutoff 23:59:59 AoE (UTC−12). Verified 26 December 2026."
+        },
+        {
+          "label": "Application track — short abstracts",
+          "type": "Contribution / application",
+          "deadline": "2023-08-27T23:59:59-12:00",
+          "source": "https://www.euroxr.org/previous-edition-conference2023",
+          "status": "verified",
+          "note": "Initial short-abstract submission for the organizer's application categories. Official cutoff 23:59:59 AoE (UTC−12). Verified 26 December 2026."
+        }
+      ],
+      "note": "Official association archive confirms 29 November–1 December 2023 at De Doelen in Rotterdam, colocated with Immersive Tech Week. Only the two explicitly dated initial calls are recorded; no separate poster/demo deadline is inferred. Rebuttals, final materials and registration are excluded. This older observation does not alter the forecast based on the latest three editions (2026, 2025, 2024)."
     }
   ],
   "journals": [
