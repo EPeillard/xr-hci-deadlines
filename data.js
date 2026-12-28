@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "families": [
     {
       "id": "vr",
@@ -5753,7 +5753,7 @@ window.CONFERENCE_DATA = {
       "location": "Seoul, South Korea",
       "region": "Outside Europe",
       "url": "https://2027.ieee-icra.org/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-28",
       "tracks": [
         {
           "label": "Papers",
@@ -5802,6 +5802,14 @@ window.CONFERENCE_DATA = {
           "source": "https://2027.ieee-icra.org/contribute/call-for-satellite-conference-centers/",
           "status": "verified",
           "note": "Historical initial application to organize a funded or non-funded local satellite conference alongside ICRA on 24–28 May 2027, not a participant registration or paper submission deadline. The official call gives 10 November 2026 without a cutoff hour or timezone; date-only precision retained. Organizer guidance: https://2027.ieee-icra.org/wp-content/uploads/sites/4/2026/10/Satellite_Event_Organiser_Pack_2027.pdf . Both sources consulted and verified 15 December 2026. Main-paper historical observations and forecasts are unchanged."
+        },
+        {
+          "label": "Satellite Conference Centers — streaming-only organizer applications",
+          "type": "Contribution / application",
+          "date": "2027-02-14",
+          "source": "https://2027.ieee-icra.org/contribute/call-for-satellite-conference-centers/",
+          "status": "verified",
+          "note": "New initial organizer application round for streaming-only, non-funded Satellite Conference Centers. Verified 28 December 2026: the official update closes funded applications and separately accepts streaming-only proposals until 14 February 2027. No cutoff hour or timezone is published; date-only precision retained. The historical 10 November 2026 application milestone remains recorded separately. This is not participant registration or a paper submission. Main-paper historical observations and forecasts are unchanged."
         }
       ],
       "event_status": "verified"
