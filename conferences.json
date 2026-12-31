@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "families": [
     {
       "id": "vr",
@@ -1967,7 +1967,7 @@
         {
           "year": 2027,
           "event_months": [
-            9
+            11
           ],
           "submission_months": [],
           "source": "https://icat.vrsj.org/"
@@ -2061,7 +2061,7 @@
         "confidence": "Low",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Latest three announced editions (2025–2027): December 2025, September–October 2026 and September 2027. Event-month envelope widened by one month. The two verified main-paper observations among these editions are August 2025 and June 2026; May–September is their widened same-year envelope. No 2027 call is announced, and the recent move to an earlier conference season makes the submission forecast uncertain. No 2028 edition or call is announced.",
+        "basis": "Latest three announced editions (2025–2027): December 2025, September–October 2026 and November 2027. Verified 31 December 2026 against the official VRSJ series page, which explicitly replaces the former 28–30 September 2027 event with 26–28 November 2027. The event-month envelope widened by one month remains August–January. The two verified main-paper observations among these editions are August 2025 and June 2026; May–September is their widened same-year envelope. No 2027 contribution deadline, 2028 edition or 2028 call is announced. Recent changes of season make these forecasts uncertain; previous forecast reasoning used the superseded September 2027 announcement.",
         "sources": [
           "https://icat.vrsj.org/"
         ]
@@ -10863,13 +10863,13 @@
       "id": "icategve2027",
       "family_id": "icategve",
       "year": 2027,
-      "start": "2027-09-28",
-      "end": "2027-09-30",
+      "start": "2027-11-26",
+      "end": "2027-11-28",
       "location": "Tokyo, Japan",
       "region": "Outside Europe",
       "url": "https://icat.vrsj.org/",
       "event_source": "https://icat.vrsj.org/",
-      "checked": "2026-11-13",
+      "checked": "2026-12-31",
       "event_status": "verified",
       "tracks": [],
       "estimated_submission": {
@@ -10879,12 +10879,12 @@
         "status": "estimated",
         "type": "Paper",
         "confidence": "Low",
-        "basis": "The organizer lists all 2027 contribution deadlines as TBA. Main-paper observations in the three preceding editions (2024–2026) are August 2024, August 2025 and June 2026; the same-year month envelope is widened to May–September. The move from December to September limits applicability; the broad window can overlap the event and is not a promised submission period.",
+        "basis": "The organizer still lists all 2027 contribution deadlines as TBA, verified 31 December 2026. Main-paper observations in 2024–2026 are August 2024, August 2025 and June 2026; the same-year month envelope remains widened to May–September, with low confidence. The event has moved from the previously announced September 2027 to November 2027, following December 2024/2025 and September–October 2026; seasonal instability limits extrapolation. This is not an announced submission period.",
         "sources": [
           "https://icat.vrsj.org/"
         ]
       },
-      "note": "Exact event dates and Tokyo announced by the official VRSJ series page. Paper abstracts, papers and poster/demo deadlines remain TBA; no specific submission day or venue within Tokyo is inferred."
+      "note": "Exact event dates and Tokyo announced by the official VRSJ series page. Paper abstracts, papers and poster/demo deadlines remain TBA; no specific submission day or venue within Tokyo is inferred. Verified 31 December 2026: the official VRSJ page explicitly replaces the former 28–30 September 2027 dates with 26–28 November 2027; the superseded dates are retained here for provenance. Tokyo is unchanged."
     },
     {
       "id": "icategve2021",
