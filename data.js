@@ -1,5 +1,5 @@
 window.CONFERENCE_DATA = {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "families": [
     {
       "id": "vr",
@@ -3663,7 +3663,7 @@ window.CONFERENCE_DATA = {
             7
           ],
           "submission_months": [
-            12
+            1
           ],
           "source": "https://ahfe.org/submissions.html"
         }
@@ -3676,15 +3676,15 @@ window.CONFERENCE_DATA = {
           "precision": "month"
         },
         "submission": {
-          "start": "2027-11-01",
-          "end": "2028-01-31",
+          "start": "2027-12-01",
+          "end": "2028-02-29",
           "precision": "month"
         },
         "status": "estimated",
         "confidence": "Low",
         "cadence_years": 1,
         "type": "Paper",
-        "basis": "Annual summer series; observed July 2026 and July 2027. Event month widened by one month. Only the 2027 call was verified: December 2026 abstracts, widened by one month with the previous-year offset preserved. Separate AHFE regional/seasonal events are not pooled. No 2028 edition announced in checked sources.",
+        "basis": "Annual summer series; observed July 2026 and July 2027. Event month widened by one month. The 2027 paper-presentation abstract deadline was extended from December 2026 (4, 18 and 31 December) to 22 January 2027, verified 1 January 2027 on the official submissions page. The current January observation yields an estimated December 2027–February 2028 window for the 2028 edition, widened by one month with the same-year submission offset. The superseded forecast used November 2027–January 2028 based on the former December deadline. Only one call observation is available; extensions make extrapolation uncertain. Separate regional/seasonal events are not pooled. No 2028 edition announced in consulted sources.",
         "sources": [
           "https://ahfe.org/series.html",
           "https://ahfe.org/submissions.html"
@@ -9126,30 +9126,30 @@ window.CONFERENCE_DATA = {
       "url": "https://ahfe.org/",
       "event_source": "https://ahfe.org/",
       "event_status": "verified",
-      "checked": "2026-12-18",
+      "checked": "2027-01-01",
       "tracks": [
         {
           "label": "Paper presentations — initial abstracts",
           "type": "Paper",
-          "date": "2026-12-31",
+          "date": "2027-01-22",
           "source": "https://ahfe.org/submissions.html",
-          "note": "500-word abstract for paper presentation; full proceedings paper is optional. No cutoff time/timezone verified. Extended again: previous published dates were 4 December and then 18 December 2026. Verified 18 December 2026.",
+          "note": "500-word abstract for paper presentation; full proceedings paper is optional. No cutoff time/timezone verified. Extended again: previous published dates were 4 December and then 18 December 2026. Verified 18 December 2026. Extended again from 2026-12-31 to 2027-01-22, verified 1 January 2027 on the official submissions page. No cutoff hour or timezone is published; date-only precision retained.",
           "status": "verified"
         },
         {
           "label": "Posters / demonstrations — abstracts",
           "type": "Poster / WiP",
-          "date": "2027-01-22",
+          "date": "2027-01-29",
           "source": "https://ahfe.org/submissions.html",
-          "note": "300-word abstract; includes demonstrations. No cutoff time/timezone verified. Extended from 28 December 2026. Verified 18 December 2026.",
+          "note": "300-word abstract; includes demonstrations. No cutoff time/timezone verified. Extended from 28 December 2026. Verified 18 December 2026. Extended again from 2027-01-22 to 2027-01-29, verified 1 January 2027 on the official submissions page. No cutoff hour or timezone is published; date-only precision retained.",
           "status": "verified"
         },
         {
           "label": "Special interest groups — abstracts",
           "type": "Contribution / application",
-          "date": "2027-01-22",
+          "date": "2027-01-29",
           "source": "https://ahfe.org/submissions.html",
-          "note": "500-word abstract. No cutoff time/timezone verified. Extended from 28 December 2026. Verified 18 December 2026.",
+          "note": "500-word abstract. No cutoff time/timezone verified. Extended from 28 December 2026. Verified 18 December 2026. Extended again from 2027-01-22 to 2027-01-29, verified 1 January 2027 on the official submissions page. No cutoff hour or timezone is published; date-only precision retained.",
           "status": "verified"
         },
         {
